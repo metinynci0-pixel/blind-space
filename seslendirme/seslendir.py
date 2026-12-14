@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Seslendirme (Gemini TTS). Kullanım (seslendirme/ içinde): python3 seslendir.py paketler/<paket>.md
+Paket tablosu: | Dosya | Konuşan | Ses | Ton, hareket | Cümle |
+Çıktı cikti/<paket>/<Dosya>, rapor cikti/<paket>/rapor.md. Var olan dosya yeniden üretilmez (yarıda kalan iş sürer).
+Ölçüt: hız 1,25 (perde korunur), baş/son sessizlik kırpılır, içte 0,5 sn'den uzun sessizlik 0,3 sn'ye
+kısaltılır, -19 LUFS, OGG Vorbis mono 22050 Hz ~32 kb/s; saniyede en çok 20 harf; erkek perde < 150 Hz, kadın >= 170 Hz.
+Ölçüte uymayan kayıt 3 kez yeniden üretilir; yine uymazsa raporda SORUN yazar."""
+import base64, json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.request
+
+import numpy as np
+
+ANAHTAR = os.environ.get("GEMINI_API_KEY", "")
+KOK = "https://generativelanguage.googleapis.com/v1beta"
+KADIN = {"zephyr", "kore", "leda", "aoede", "callirrhoe", "autonoe", "despina", "erinome", "laomedeia", "achernar",
+         "gacrux", "pulcherrima", "vindemiatrix", "sulafat"}
+ORNEK = 24000  # Gemini TTS: 24 kHz, 16 bit, mono PCM
+DENEME = 3
+
+
+def istek(yol, govde=None):
+    req = urllib.request.Request(KOK + yol, data=json.dumps(govde).encode() if govde else None,
+                                 headers={"x-goog-api-key": ANAHTAR, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.load(r)
+
+
+def modeller():
+    adlar = [m["name"].split("/")[-1] for m in istek("/models?pageSize=200").get("models", []) if "tts" in m["name"]]
+    adlar.sort(key=lambda a: (0 if "pro" in a else 1, a))
+    return adlar
+
+
+def uret(model, ses, metin, ton):
+    yazi = f"Şu Türkçe cümleyi şöyle söyle ({ton}): {metin}" if ton else f"Şu Türkçe cümleyi doğal söyle: {metin}"
+    govde = {"contents": [{"parts": [{"text": yazi}]}],
+             "generationConfig": {"responseModalities": ["AUDIO"],
+                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
+    c = istek(f"/models/{model}:generateContent", govde)
+    return np.frombuffer(base64.b64decode(c["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), np.int16)
+
+
+def sessizlik_duzelt(x):
+    """Baş/son sessizliği 0,05 sn'ye, içte 0,5 sn'den uzunları 0,3 sn'ye indirir (20 ms pencere, -40 dBFS)."""
+    p = ORNEK // 50
+    n = len(x) // p
+    if n == 0:
+        return x
+    rms = np.sqrt((x[: n * p].astype(float).reshape(n, p) ** 2).mean(axis=1))
+    ses = rms > 32768 * 10 ** (-40 / 20)
+    if not ses.any():
+        return x
+    bas, son = int(np.argmax(ses)), int(n - np.argmax(ses[::-1]))
+    parca, i = [], bas
+    while i < son:
+        j = i
+        while j < son and ses[j] == ses[i]:
+            j += 1
+        uzun = j - i
+        if not ses[i] and uzun > 25:  # 0,5 sn
+            uzun = 15  # 0,3 sn
+        parca.append(x[i * p: (i + uzun) * p])
+        i = j
+    kenar = np.zeros(ORNEK // 20, np.int16)
+    return np.concatenate([kenar, *parca, kenar])
+
+
+def ogg(x, hedef):
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    girdi = ["-f", "s16le", "-ar", str(ORNEK), "-ac", "1", "-i", "-"]
+    olc = subprocess.run(["ffmpeg", "-hide_banner", *girdi, "-af", "atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:print_format=json",
+                          "-f", "null", "-"], input=x.tobytes(), capture_output=True).stderr.decode(errors="replace")
+    o = json.loads(olc[olc.rindex("{"): olc.rindex("}") + 1])
+    filtre = (f"atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:measured_I={o['input_i']}:measured_TP={o['input_tp']}"
+              f":measured_LRA={o['input_lra']}:measured_thresh={o['input_thresh']}:offset={o['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *girdi, "-af", filtre, "-ar", "22050", "-ac", "1",
+                    "-c:a", "libvorbis", "-b:a", "32k", str(hedef)], input=x.tobytes(), check=True)
+
+
+def pcm16k(dosya):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(dosya), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(float)
+
+
+def perde(x):
+    out = []
+    for i in range(0, len(x) - 1024, 320):
+        w = x[i:i + 1024] - x[i:i + 1024].mean()
+        if np.sqrt((w ** 2).mean()) < 500:
+            continue
+        a = np.correlate(w, w, "full")[1023:]
+        lo, hi = 16000 // 400, 16000 // 70
+        k = lo + int(np.argmax(a[lo:hi]))
+        if a[k] > 0.4 * a[0]:
+            out.append(16000 / k)
+    return float(np.median(out)) if out else 0.0
+
+
+def en_uzun_ic_sessizlik(x):
+    p = 320
+    n = len(x) // p
+    sesli = np.sqrt((x[: n * p].reshape(n, p) ** 2).mean(axis=1)) > 32768 * 10 ** (-40 / 20)
+    if not sesli.any():
+        return 0.0
+    bas, son = int(np.argmax(sesli)), int(n - np.argmax(sesli[::-1]))
+    en, s = 0, 0
+    for v in sesli[bas:son]:
+        s = 0 if v else s + 1
+        en = max(en, s)
+    return en * p / 16000
+
+
+def denetle(dosya, ses, metin):
+    x = pcm16k(dosya)
+    sure = len(x) / 16000
+    hz = perde(x)
+    harf = len(re.findall(r"\w", metin))
+    hiz = harf / sure if sure else 99
+    ic = en_uzun_ic_sessizlik(x)
+    kadin = ses.lower() in KADIN
+    sorun = []
+    if hiz > 20:
+        sorun.append("hızlı")
+    if ic > 0.5:
+        sorun.append("sessizlik")
+    if hz and (hz < 170 if kadin else hz >= 150):
+        sorun.append("perde")
+    return sure, hz, hiz, sorun
+
+
+def satirlar(paket):
+    for s in paket.read_text(encoding="utf-8").splitlines():
+        h = [c.strip() for c in s.strip().strip("|").split("|")]
+        if len(h) >= 5 and h[0].endswith(".ogg"):
+            yield h[0], h[1], h[2], h[3], h[4]
+
+
+def main():
+    if not ANAHTAR:
+        sys.exit("GEMINI ANAHTARI YOK (depo ayarları > Secrets > GEMINI_API_KEY)")
+    paket = pathlib.Path(sys.argv[1])
+    kok = pathlib.Path("cikti") / paket.stem
+    mod = modeller()
+    print("TTS modelleri:", mod)
+    if not mod:
+        sys.exit("TTS modeli yok")
+    rapor = [f"# {paket.stem} raporu", "", "| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |", "|---|---|---|---|---:|---:|---:|---|"]
+    sorunlu = 0
+    for dosya, kisi, ses, ton, metin in satirlar(paket):
+        hedef = kok / dosya
+        model_adi = "önceden"
+        if not hedef.exists():
+            sonuc = None
+            for deneme in range(DENEME):
+                for model in mod:
+                    try:
+                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton)), hedef)
+                        model_adi = model
+                        break
+                    except urllib.error.HTTPError as e:
+                        print("HATA", dosya, model, e.code, e.read()[:200].decode(errors="replace"))
+                        time.sleep(30 if e.code == 429 else 3)
+                    except Exception as e:  # noqa: BLE001
+                        print("HATA", dosya, model, repr(e)[:200])
+                if not hedef.exists():
+                    break
+                sonuc = denetle(hedef, ses, metin)
+                if not sonuc[3]:
+                    break
+                print("YENİDEN", dosya, sonuc[3])
+                if deneme < DENEME - 1:
+                    hedef.unlink()
+                time.sleep(2)
+            if not hedef.exists():
+                rapor.append(f"| {dosya} | {kisi} | {ses} | - | - | - | - | ÜRETİLEMEDİ |")
+                sorunlu += 1
+                continue
+        sure, hz, hiz, sorun = denetle(hedef, ses, metin)
+        durum = "GEÇTİ" if not sorun else "SORUN: " + ", ".join(sorun)
+        sorunlu += 1 if sorun else 0
+        rapor.append(f"| {dosya} | {kisi} | {ses} | {model_adi} | {sure:.2f} | {hz:.0f} | {hiz:.1f} | {durum} |")
+        print(durum, dosya)
+    rapor += ["", f"Sorunlu: {sorunlu}"]
+    kok.mkdir(parents=True, exist_ok=True)
+    (kok / "rapor.md").write_text("\n".join(rapor) + "\n", encoding="utf-8")
+    print("ÖZET sorunlu:", sorunlu)
+
+
+if __name__ == "__main__":
+    main()
