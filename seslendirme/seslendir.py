@@ -14,6 +14,9 @@ import numpy as np
 # Birden çok anahtar (sahibi 15 Ara): GEMINI_API_KEY, GEMINI_API_KEY_2 ... _5; kota (429) dolunca sıradakine geçilir.
 ANAHTARLAR = [a for a in [os.environ.get("GEMINI_API_KEY", "")] + [os.environ.get(f"GEMINI_API_KEY_{i}", "") for i in range(2, 6)] if a]
 _ak = 0  # kullanılan anahtarın sırası
+if os.environ.get("TEK_ANAHTAR"):  # ölçüm (16 Ara): yalnız bir anahtar
+    ANAHTARLAR = [a for a in [os.environ.get(os.environ["TEK_ANAHTAR"], "")] if a]
+URETIM = 0  # başarılı TTS çağrısı sayısı (yeniden denemeler dahil)
 ANAHTAR = ANAHTARLAR[0] if ANAHTARLAR else ""
 KOK = "https://generativelanguage.googleapis.com/v1beta"
 KADIN = {"zephyr", "kore", "leda", "aoede", "callirrhoe", "autonoe", "despina", "erinome", "laomedeia", "achernar",
@@ -106,6 +109,8 @@ def uret(model, ses, metin, ton, kart="", an="", kisa=False):
             SISTEM_OK = False
             return uret(model, ses, metin, ton, kart, an)
         raise
+    global URETIM
+    URETIM += 1
     return np.frombuffer(base64.b64decode(c["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), np.int16)
 
 
@@ -304,7 +309,9 @@ def main():
     rapor += ["", f"Sorunlu: {sorunlu}"]
     kok.mkdir(parents=True, exist_ok=True)
     (kok / "rapor.md").write_text("\n".join(rapor) + "\n", encoding="utf-8")
-    print("ÖZET sorunlu:", sorunlu)
+    print("ÖZET sorunlu:", sorunlu, "| başarılı TTS çağrısı:", URETIM, "| kota bitti:", kota_bitti)
+    rapor_ek = kok / "rapor.md"
+    rapor_ek.write_text(rapor_ek.read_text(encoding="utf-8") + f"Başarılı TTS çağrısı: {URETIM}; kota bitti: {kota_bitti}\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

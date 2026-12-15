@@ -6,6 +6,9 @@ on:
       paket:
         description: "seslendirme/paketler altındaki dosya adı (ör. paket_04.md); boşsa hepsi"
         required: false
+      anahtar:
+        description: "yalnız bu anahtarı kullan (ör. GEMINI_API_KEY_4); boşsa hepsi sırayla"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -30,6 +33,7 @@ jobs:
           GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
           GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           PAKET: ${{ github.event.inputs.paket }}
+          TEK_ANAHTAR: ${{ github.event.inputs.anahtar }}
         run: |
           if [ -n "$PAKET" ]; then liste="paketler/$PAKET"; else liste=$(ls paketler/*.md 2>/dev/null || true); fi
           for p in $liste; do echo "== $p"; python3 -u seslendir.py "$p"; done
