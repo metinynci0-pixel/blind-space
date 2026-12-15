@@ -55,7 +55,11 @@ def _ak_ilerle():
 
 def modeller():
     adlar = [m["name"].split("/")[-1] for m in istek("/models?pageSize=200").get("models", []) if "tts" in m["name"]]
-    adlar.sort(key=lambda a: (0 if "pro" in a else 1, a))
+    # EN İYİ ÖNCE (sahibi 16 Ara): pro, sonra en yeni flash, en sonda eski/lite; kötüsüne yalnız mecburen geçilir.
+    def puan(a):
+        surum = float((re.findall(r"(\d+\.\d+)", a) or ["0"])[0])
+        return (0 if "pro" in a else 1, 1 if "lite" in a else 0, -surum, a)
+    adlar.sort(key=puan)
     return adlar
 
 
@@ -75,7 +79,7 @@ def yonerge(metin, ton, kart, an):
     return "\n".join(b)
 
 
-SISTEM_OK = True  # model systemInstruction kabul ediyor mu (16 Ara: notlar okunmasın diye ayrı)
+SISTEM_YOK = set()  # systemInstruction kabul etmeyen modeller (16 Ara: notlar okunmasın diye ayrı)
 
 
 def _govde(yazi, ses, sistem=None):
@@ -91,11 +95,10 @@ def uret(model, ses, metin, ton, kart="", an="", kisa=False):
     """NOT OKUNMASIN (16 Ara): yönetmen notu systemInstruction'a, okunacak metin tek başına contents'e.
     Model systemInstruction almazsa eski tek-parça düzene döner. kisa=True: not okunduysa yeniden denemede
     yalnız kısa ton + metin gönderilir."""
-    global SISTEM_OK
     if kisa:
         yazi = (f"{ton} söyle: " if ton else "Söyle: ") + metin
         govde = _govde(yazi, ses)
-    elif SISTEM_OK:
+    elif model not in SISTEM_YOK:
         sistem = yonerge("", ton, kart, an).rsplit("# METİN", 1)[0].strip()
         sistem += "\n\nKullanıcının gönderdiği metni olduğu gibi seslendir; bu notları asla okuma, bir şey ekleme."
         govde = _govde(metin, ses, sistem)
@@ -104,9 +107,9 @@ def uret(model, ses, metin, ton, kart="", an="", kisa=False):
     try:
         c = istek(f"/models/{model}:generateContent", govde)
     except urllib.error.HTTPError as e:
-        if e.code == 400 and SISTEM_OK and not kisa and "systemInstruction" in govde:
-            print("systemInstruction kabul edilmedi; tek parça düzene dönülüyor:", e.read()[:200])
-            SISTEM_OK = False
+        if e.code == 400 and not kisa and "systemInstruction" in govde:
+            print(model, "systemInstruction kabul etmedi; bu modelde tek parça düzen:", e.read()[:120])
+            SISTEM_YOK.add(model)
             return uret(model, ses, metin, ton, kart, an)
         raise
     global URETIM
@@ -290,7 +293,8 @@ def main():
                 if not hedef.exists():
                     break
                 sonuc = denetle(hedef, ses, metin)
-                if not sonuc[3]:
+                # YENİDEN YALNIZ GERÇEK BOZUKLUKTA (sahibi 16 Ara): not okunması; hız/perde yalnız rapora yazılır.
+                if not any("uzun" in x for x in sonuc[3]):
                     break
                 print("YENİDEN", dosya, sonuc[3])
                 kisa = kisa or any("uzun" in x for x in sonuc[3])  # not okunduysa kısa yönergeyle dene
