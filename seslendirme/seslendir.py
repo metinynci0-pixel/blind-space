@@ -31,11 +31,23 @@ def istek(yol, govde=None):
             with urllib.request.urlopen(req, timeout=180) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
+            if e.code == 429 and ":generateContent" in yol:
+                raise  # üretimde kota kararı ana döngüde: önce öteki model, sonra öteki anahtar
             if e.code == 429 and _ak + 1 < len(ANAHTARLAR):
                 _ak += 1
                 print(f"KOTA DOLDU: {_ak + 1}. anahtara geçildi")
                 continue
             raise
+
+
+def _ak_al():
+    return _ak
+
+
+def _ak_ilerle():
+    global _ak
+    _ak += 1
+    print(f"KOTA DOLDU: {_ak + 1}. anahtara geçildi")
 
 
 def modeller():
@@ -201,22 +213,46 @@ def main():
     rapor = [f"# {paket.stem} raporu", "", "| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |", "|---|---|---|---|---:|---:|---:|---|"]
     sorunlu = 0
     kart = kartlar(paket)
+    tukenen = set()  # (anahtar sırası, model): günlük kotası biten
+    kota_bitti = False
     for dosya, kisi, ses, ton, metin, an in satirlar(paket):
         hedef = kok / dosya
         model_adi = "önceden"
         if not hedef.exists():
             sonuc = None
             for deneme in range(DENEME):
-                for model in mod:
+                # KOTA (15 Ara): 429'da önce aynı anahtarla öteki model (pro kotası küçük), o da bitince sıradaki anahtar.
+                # Dakikalık sınırda kısa beklenir; günlük kota hepsinde bittiyse paket durur, üretilenler gönderilir.
+                hatali = set()
+                bekleme = 0
+                while not hedef.exists() and not kota_bitti:
+                    adaylar = [m for m in mod if (_ak_al(), m) not in tukenen and m not in hatali]
+                    if not adaylar:
+                        if any((_ak_al(), m) in tukenen for m in mod) and _ak_al() + 1 < len(ANAHTARLAR):
+                            _ak_ilerle()
+                            continue
+                        if all((_ak_al(), m) in tukenen for m in mod):
+                            kota_bitti = True
+                            print("KOTA BİTTİ: bütün anahtarlarda günlük kota doldu; paket burada duruyor")
+                        break
+                    model = adaylar[0]
                     try:
                         ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an)), hedef)
                         model_adi = model
-                        break
                     except urllib.error.HTTPError as e:
-                        print("HATA", dosya, model, e.code, e.read()[:200].decode(errors="replace"))
-                        time.sleep(30 if e.code == 429 else 3)
+                        govde = e.read()[:600].decode(errors="replace")
+                        print("HATA", dosya, model, e.code, govde[:200])
+                        if e.code == 429 and ("PerDay" in govde or bekleme >= 4):
+                            tukenen.add((_ak_al(), model))  # bu anahtarın bu modeldeki kotası bitti
+                        elif e.code == 429:
+                            bekleme += 1
+                            time.sleep(25)  # dakikalık sınır
+                        else:
+                            hatali.add(model)
+                            time.sleep(3)
                     except Exception as e:  # noqa: BLE001
                         print("HATA", dosya, model, repr(e)[:200])
+                        hatali.add(model)
                 if not hedef.exists():
                     break
                 sonuc = denetle(hedef, ses, metin)
