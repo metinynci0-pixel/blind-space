@@ -1,7 +1,7 @@
 # Brielle yakınlık örnek (6 satır; sahibi dinleyecek)
 
 ## Kişiler
-- Brielle: Brielle Knox; Kırklarının başında, gece hayatını seven, flörtçü, kendinden emin bir kadın. Mahallede herkesi tanır, dedikoduya bayılır; şakacı ve iğneleyici ama içinde kırılgan bir yan var. Sesi sıcak, hafif kısık, gülerken tınısı yükselir; cilveli satırlarda yavaşlar, kırgın satırlarda kısa ve soğuk keser. Jordan'a "motorcu" der; onu önce sokakta tanıdı, şimdi ondan hoşlanıyor. Türkçeyi doğal, gündelik İstanbul ağzıyla, Türkçe vurgu ve tonlamayla konuşur. Ad söylenişi: "Briyel".
+- Brielle: Brielle Knox; Kırklarının başında, gece hayatını seven, flörtçü, kendinden emin bir kadın. Mahallede herkesi tanır, dedikoduya bayılır; şakacı ve iğneleyici ama içinde kırılgan bir yan var. Sesi sıcak, hafif kısık, gülerken tınısı yükselir; cilveli satırlarda yavaşlar, kırgın satırlarda kısa ve soğuk keser. Jordan'a "motorcu" der; onu önce sokakta tanıdı, şimdi ondan hoşlanıyor. Türkçeyi doğal, gündelik İstanbul ağzıyla, Türkçe vurgu ve tonlamayla konuşur. Söyleyiş: "Neon Kulüp" mahalledeki bir gece kulübünün ÖZEL ADIDIR, tabeladaki isim gibi söylenir: iki kelime tek ad olarak, "Neon" kelimesine hafif vurgu, "Neon" ile "Kulüp" arasında çok kısa bir duraksama; "neon ışıklı bir kulüp" gibi sıradan kelimeler olarak okunmaz. Ad söylenişi: "Briyel".
 - Jordan: Jordan Cross; Otuzlarında, kurye olarak çalışan, motoru olan sakin ve özgüvenli bir adam. Sesi orta-kalın, rahat, az konuşur; şakalarında kuru bir mizah var. Brielle'le yakınlaşıyor.
 - Betim: Oyunun anlatıcısı; tarafsız, yumuşak, alçak sesli; olanı kısa ve sakin anlatır, kimseye hitap etmez.
 
