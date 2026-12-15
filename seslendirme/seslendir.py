@@ -72,12 +72,40 @@ def yonerge(metin, ton, kart, an):
     return "\n".join(b)
 
 
-def uret(model, ses, metin, ton, kart="", an=""):
-    yazi = yonerge(metin, ton, kart, an)
-    govde = {"contents": [{"parts": [{"text": yazi}]}],
-             "generationConfig": {"responseModalities": ["AUDIO"],
-                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
-    c = istek(f"/models/{model}:generateContent", govde)
+SISTEM_OK = True  # model systemInstruction kabul ediyor mu (16 Ara: notlar okunmasın diye ayrı)
+
+
+def _govde(yazi, ses, sistem=None):
+    g = {"contents": [{"role": "user", "parts": [{"text": yazi}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"],
+                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
+    if sistem:
+        g["systemInstruction"] = {"parts": [{"text": sistem}]}
+    return g
+
+
+def uret(model, ses, metin, ton, kart="", an="", kisa=False):
+    """NOT OKUNMASIN (16 Ara): yönetmen notu systemInstruction'a, okunacak metin tek başına contents'e.
+    Model systemInstruction almazsa eski tek-parça düzene döner. kisa=True: not okunduysa yeniden denemede
+    yalnız kısa ton + metin gönderilir."""
+    global SISTEM_OK
+    if kisa:
+        yazi = (f"{ton} söyle: " if ton else "Söyle: ") + metin
+        govde = _govde(yazi, ses)
+    elif SISTEM_OK:
+        sistem = yonerge("", ton, kart, an).rsplit("# METİN", 1)[0].strip()
+        sistem += "\n\nKullanıcının gönderdiği metni olduğu gibi seslendir; bu notları asla okuma, bir şey ekleme."
+        govde = _govde(metin, ses, sistem)
+    else:
+        govde = _govde(yonerge(metin, ton, kart, an), ses)
+    try:
+        c = istek(f"/models/{model}:generateContent", govde)
+    except urllib.error.HTTPError as e:
+        if e.code == 400 and SISTEM_OK and not kisa and "systemInstruction" in govde:
+            print("systemInstruction kabul edilmedi; tek parça düzene dönülüyor:", e.read()[:200])
+            SISTEM_OK = False
+            return uret(model, ses, metin, ton, kart, an)
+        raise
     return np.frombuffer(base64.b64decode(c["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), np.int16)
 
 
@@ -220,6 +248,7 @@ def main():
         model_adi = "önceden"
         if not hedef.exists():
             sonuc = None
+            kisa = False
             for deneme in range(DENEME):
                 # KOTA (15 Ara): 429'da önce aynı anahtarla öteki model (pro kotası küçük), o da bitince sıradaki anahtar.
                 # Dakikalık sınırda kısa beklenir; günlük kota hepsinde bittiyse paket durur, üretilenler gönderilir.
@@ -237,7 +266,7 @@ def main():
                         break
                     model = adaylar[0]
                     try:
-                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an)), hedef)
+                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an, kisa)), hedef)
                         model_adi = model
                     except urllib.error.HTTPError as e:
                         govde = e.read()[:600].decode(errors="replace")
@@ -259,6 +288,7 @@ def main():
                 if not sonuc[3]:
                     break
                 print("YENİDEN", dosya, sonuc[3])
+                kisa = kisa or any("uzun" in x for x in sonuc[3])  # not okunduysa kısa yönergeyle dene
                 if deneme < DENEME - 1:
                     hedef.unlink()
                 time.sleep(2)
