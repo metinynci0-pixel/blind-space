@@ -55,10 +55,10 @@ def _ak_ilerle():
 
 def modeller():
     adlar = [m["name"].split("/")[-1] for m in istek("/models?pageSize=200").get("models", []) if "tts" in m["name"]]
-    # EN İYİ ÖNCE (sahibi 16 Ara): pro, sonra en yeni flash, en sonda eski/lite; kötüsüne yalnız mecburen geçilir.
+    # EN İYİ ÖNCE (sahibi 16 Ara): en iyi SONUÇ önce. 3.8 notları okuyabiliyor (16 Ara ölçüm), 3.1 temiz: pro, 3.1, 3.8, 2.5, lite.
+    sira = ["pro", "3.1-flash", "3.8-flash-tts", "2.5-flash", "lite"]
     def puan(a):
-        surum = float((re.findall(r"(\d+\.\d+)", a) or ["0"])[0])
-        return (0 if "pro" in a else 1, 1 if "lite" in a else 0, -surum, a)
+        return (next((i for i, k in enumerate(sira) if k in a), len(sira)), a)
     adlar.sort(key=puan)
     return adlar
 
