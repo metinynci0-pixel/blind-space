@@ -14,7 +14,7 @@ concurrency:
 jobs:
   seslendir:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     defaults:
       run:
         working-directory: seslendirme
@@ -32,7 +32,7 @@ jobs:
           PAKET: ${{ github.event.inputs.paket }}
         run: |
           if [ -n "$PAKET" ]; then liste="paketler/$PAKET"; else liste=$(ls paketler/*.md 2>/dev/null || true); fi
-          for p in $liste; do echo "== $p"; python3 seslendir.py "$p"; done
+          for p in $liste; do echo "== $p"; python3 -u seslendir.py "$p"; done
       - name: Gönder
         if: always()
         run: |
