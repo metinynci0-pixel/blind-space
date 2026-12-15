@@ -1,0 +1,1 @@
+# Anahtar sınaması (ses üretmez)

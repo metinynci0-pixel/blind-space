@@ -183,6 +183,16 @@ def main():
     if not ANAHTAR:
         sys.exit("GEMINI ANAHTARI YOK (depo ayarları > Secrets > GEMINI_API_KEY)")
     paket = pathlib.Path(sys.argv[1])
+    if paket.stem == "anahtar_sina":  # her anahtarı model listesiyle dener (TTS kotası harcamaz)
+        global _ak
+        for i in range(len(ANAHTARLAR)):
+            _ak = i
+            try:
+                n = len(modeller())
+                print(f"ANAHTAR {i + 1}: ÇALIŞIYOR ({n} TTS modeli)")
+            except Exception as e:  # noqa: BLE001
+                print(f"ANAHTAR {i + 1}: HATA {getattr(e, 'code', '')} {repr(e)[:120]}")
+        return
     kok = pathlib.Path("cikti") / paket.stem
     mod = modeller()
     print("TTS modelleri:", mod, "| anahtar sayısı:", len(ANAHTARLAR))
