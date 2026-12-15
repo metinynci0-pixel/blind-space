@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Seslendirme (Gemini TTS). Kullanım (seslendirme/ içinde): python3 seslendir.py paketler/<paket>.md
-Paket tablosu: | Dosya | Konuşan | Ses | Ton, hareket | Cümle |
+Paket tablosu: | Dosya | Konuşan | Ses | Ton, hareket | Cümle | An | (An seçmeli: yer, az önce ne oldu, kime)
+Paketin başında '## Kişiler' altında konuşan başına kart: '- Ad: kim, yaş, karakter, ses rengi, Jordan'la ilişkisi, söyleyiş'.
+Yönlendirme yönetmen notu biçimindedir (ses profili, sahne, yönetmen notları, metin); yalnız METİN okunur.
 Çıktı cikti/<paket>/<Dosya>, rapor cikti/<paket>/rapor.md. Var olan dosya yeniden üretilmez (yarıda kalan iş sürer).
 Ölçüt: hız 1,25 (perde korunur), baş/son sessizlik kırpılır, içte 0,5 sn'den uzun sessizlik 0,3 sn'ye
 kısaltılır, -19 LUFS, OGG Vorbis mono 22050 Hz ~32 kb/s; saniyede en çok 20 harf; erkek perde < 150 Hz, kadın >= 170 Hz.
@@ -30,8 +32,24 @@ def modeller():
     return adlar
 
 
-def uret(model, ses, metin, ton):
-    yazi = f"Şu Türkçe cümleyi şöyle söyle ({ton}): {metin}" if ton else f"Şu Türkçe cümleyi doğal söyle: {metin}"
+GENEL_NOT = ("Dil Türkçe; doğal, günlük konuşma: okuma değil, sahnedeki bir oyuncu gibi yaşayarak söyle. "
+             "Türkçe sesleri doğru çıkar (ğ uzatır, ı, ö, ü net); yabancı adları yazıldığı gibi Türkçe söyle. "
+             "Anlam vurgusunu doğal yere koy, cümle sonunu yutma. Spiker ya da reklam tonu yok.")
+
+
+def yonerge(metin, ton, kart, an):
+    """Gemini TTS için yönetmen notu (Google'ın önerdiği bölüm düzeni); yalnız METİN okunur."""
+    b = ["Aşağıdaki METİN'i seslendir. Yalnız METİN'deki cümleyi söyle; başlıkları ve notları ASLA okuma, ekleme yapma.", ""]
+    if kart:
+        b += ["# SES PROFİLİ", kart, ""]
+    if an:
+        b += ["# SAHNE", an, ""]
+    b += ["# YÖNETMEN NOTLARI", (f"Okuyuş: {ton}. " if ton else "") + GENEL_NOT, "", "# METİN", metin]
+    return "\n".join(b)
+
+
+def uret(model, ses, metin, ton, kart="", an=""):
+    yazi = yonerge(metin, ton, kart, an)
     govde = {"contents": [{"parts": [{"text": yazi}]}],
              "generationConfig": {"responseModalities": ["AUDIO"],
                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
@@ -121,6 +139,8 @@ def denetle(dosya, ses, metin):
     sorun = []
     if hiz > 20:
         sorun.append("hızlı")
+    if sure > 1.5 and hiz < 7:
+        sorun.append("uzun (not okunmuş olabilir)")
     if ic > 0.5:
         sorun.append("sessizlik")
     if hz and (hz < 170 if kadin else hz >= 150):
@@ -128,11 +148,23 @@ def denetle(dosya, ses, metin):
     return sure, hz, hiz, sorun
 
 
+def kartlar(paket):
+    """'## Kişiler' altındaki '- Ad: kart' satırları."""
+    k, icinde = {}, False
+    for s in paket.read_text(encoding="utf-8").splitlines():
+        if s.startswith("## "):
+            icinde = s[3:].strip().lower().startswith("kişiler")
+        elif icinde and s.startswith("- ") and ":" in s:
+            ad, kart = s[2:].split(":", 1)
+            k[ad.strip()] = kart.strip()
+    return k
+
+
 def satirlar(paket):
     for s in paket.read_text(encoding="utf-8").splitlines():
         h = [c.strip() for c in s.strip().strip("|").split("|")]
         if len(h) >= 5 and h[0].endswith(".ogg"):
-            yield h[0], h[1], h[2], h[3], h[4]
+            yield h[0], h[1], h[2], h[3], h[4], (h[5] if len(h) > 5 else "")
 
 
 def main():
@@ -146,7 +178,8 @@ def main():
         sys.exit("TTS modeli yok")
     rapor = [f"# {paket.stem} raporu", "", "| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |", "|---|---|---|---|---:|---:|---:|---|"]
     sorunlu = 0
-    for dosya, kisi, ses, ton, metin in satirlar(paket):
+    kart = kartlar(paket)
+    for dosya, kisi, ses, ton, metin, an in satirlar(paket):
         hedef = kok / dosya
         model_adi = "önceden"
         if not hedef.exists():
@@ -154,7 +187,7 @@ def main():
             for deneme in range(DENEME):
                 for model in mod:
                     try:
-                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton)), hedef)
+                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an)), hedef)
                         model_adi = model
                         break
                     except urllib.error.HTTPError as e:
