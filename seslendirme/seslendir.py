@@ -11,7 +11,10 @@ import base64, json, os, pathlib, re, subprocess, sys, time, urllib.error, urlli
 
 import numpy as np
 
-ANAHTAR = os.environ.get("GEMINI_API_KEY", "")
+# Birden çok anahtar (sahibi 15 Ara): GEMINI_API_KEY, GEMINI_API_KEY_2 ... _5; kota (429) dolunca sıradakine geçilir.
+ANAHTARLAR = [a for a in [os.environ.get("GEMINI_API_KEY", "")] + [os.environ.get(f"GEMINI_API_KEY_{i}", "") for i in range(2, 6)] if a]
+_ak = 0  # kullanılan anahtarın sırası
+ANAHTAR = ANAHTARLAR[0] if ANAHTARLAR else ""
 KOK = "https://generativelanguage.googleapis.com/v1beta"
 KADIN = {"zephyr", "kore", "leda", "aoede", "callirrhoe", "autonoe", "despina", "erinome", "laomedeia", "achernar",
          "gacrux", "pulcherrima", "vindemiatrix", "sulafat"}
@@ -20,10 +23,19 @@ DENEME = 3
 
 
 def istek(yol, govde=None):
-    req = urllib.request.Request(KOK + yol, data=json.dumps(govde).encode() if govde else None,
-                                 headers={"x-goog-api-key": ANAHTAR, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return json.load(r)
+    global _ak
+    while True:
+        req = urllib.request.Request(KOK + yol, data=json.dumps(govde).encode() if govde else None,
+                                     headers={"x-goog-api-key": ANAHTARLAR[_ak], "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and _ak + 1 < len(ANAHTARLAR):
+                _ak += 1
+                print(f"KOTA DOLDU: {_ak + 1}. anahtara geçildi")
+                continue
+            raise
 
 
 def modeller():
@@ -173,7 +185,7 @@ def main():
     paket = pathlib.Path(sys.argv[1])
     kok = pathlib.Path("cikti") / paket.stem
     mod = modeller()
-    print("TTS modelleri:", mod)
+    print("TTS modelleri:", mod, "| anahtar sayısı:", len(ANAHTARLAR))
     if not mod:
         sys.exit("TTS modeli yok")
     rapor = [f"# {paket.stem} raporu", "", "| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |", "|---|---|---|---|---:|---:|---:|---|"]

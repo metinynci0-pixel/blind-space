@@ -25,6 +25,10 @@ jobs:
       - name: Seslendir
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           PAKET: ${{ github.event.inputs.paket }}
         run: |
           if [ -n "$PAKET" ]; then liste="paketler/$PAKET"; else liste=$(ls paketler/*.md 2>/dev/null || true); fi
