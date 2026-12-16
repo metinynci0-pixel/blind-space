@@ -1,0 +1,15 @@
+# Kısa karşılıklar yeniden (7 satır: perdesi yüksek çıkan erkek kayıtları; yönetici 16 Ara)
+
+## Kişiler
+- Erkek yoldan geçen: Kırklarının ortasında, mahallede yaşayan sıradan bir adam; çalışan, ağırbaşlı, kısa konuşan. Sesi tok, kalın, alçak perdeli, göğüsten gelen, rahat. Jordan'ı tanımaz; ona bir yabancı gibi, mesafeli ama nazik konuşur. Türkçeyi doğal, gündelik İstanbul ağzıyla, Türkçe vurgu ve tonlamayla konuşur.
+- Jordan: Jordan Cross; Otuzlarında, kurye olarak çalışan, motoru olan sakin ve özgüvenli bir adam. Sesi kalın, alçak perdeli, göğüsten gelen, rahat, az konuşur; şakalarında kuru bir mizah var. Türkçeyi doğal, gündelik İstanbul ağzıyla, Türkçe vurgu ve tonlamayla konuşur. Ad söylenişi: "Cordın".
+
+| Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
+|---|---|---|---|---|---|
+| yaya/kisa/kisa_selam_3_e.ogg | Erkek yoldan geçen | Charon | sıcak, kısa, hafif gülümseyerek, orta tempo, normal ses; alçak ve kalın sesle, sesini yükseltmeden | Selam, nasılsın? | Gündüz, kaldırımda yürürken; tanımadığı bir adam (Jordan) ona dönüp seslendi. Durmadan, geçerken kısa bir selam veriyor. |
+| yaya/kisa/kisa_acele_1_e.ogg | Erkek yoldan geçen | Charon | telaşlı ama kibar, orta tempo, özür diler gibi; alçak ve kalın sesle, sesini yükseltmeden | Acelem var, kusura bakma. | Kaldırımda hızlı adımlarla bir yere yetişmeye çalışırken tanımadığı bir adam (Jordan) ona seslendi. Durmadan, yürümeye devam ederken özür diler gibi söylüyor. |
+| yaya/kisa/kisa_acele_2_e.ogg | Erkek yoldan geçen | Charon | telaşlı ama kibar, orta tempo, özür diler gibi; alçak ve kalın sesle, sesini yükseltmeden | Şimdi olmaz, yetişmem gereken yer var. | Kaldırımda hızlı adımlarla bir yere yetişmeye çalışırken tanımadığı bir adam (Jordan) ona seslendi. Durmadan, yürümeye devam ederken özür diler gibi söylüyor. |
+| yaya/kisa/kisa_yok_3_e.ogg | Erkek yoldan geçen | Charon | nazik ama kapalı, sakin ve biraz yavaş, hafif omuz silker gibi; alçak ve kalın sesle, sesini yükseltmeden | Konuşacak bir şeyimiz kalmadı gibi. | Kaldırımda; az önce bu adamla (Jordan) konuştu, adam yine bir şey sormak istiyor. Kırmadan ama konuşmayı kapatarak söylüyor. |
+| yaya/kisa/jordan_laf_1.ogg | Jordan | Zubenelgenubi | rahat, samimi, hafif gülümseyerek; kalın ve alçak sesle, bağırmadan, rahat bir seslenişle | Hey, merhaba! | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
+| yaya/kisa/jordan_laf_2.ogg | Jordan | Zubenelgenubi | arkadaşça, rahat, merakla; kalın ve alçak sesle, bağırmadan, rahat bir seslenişle | Selam, nasıl gidiyor? | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
+| yaya/kisa/jordan_laf_3.ogg | Jordan | Zubenelgenubi | neşeli, hafif şakacı, sıcak; kalın ve alçak sesle, bağırmadan, rahat bir seslenişle | Hey, selam sana! | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
