@@ -5,6 +5,6 @@
 
 | Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
 |---|---|---|---|---|---|
-| yaya/kisa/jordan_laf_1.ogg | Jordan | Zubenelgenubi | rahat, samimi, hafif gülümseyerek; biraz yüksek sesle, camdan dışarı seslenir gibi | Hey, merhaba! | Gündüz, şehirde; Jordan motorunu kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine camdan, birkaç metre öteden sesleniyor. |
-| yaya/kisa/jordan_laf_2.ogg | Jordan | Zubenelgenubi | arkadaşça, rahat, merakla; biraz yüksek sesle, dışarı seslenir gibi | Selam, nasıl gidiyor? | Gündüz, şehirde; Jordan motorunu kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
-| yaya/kisa/jordan_laf_3.ogg | Jordan | Zubenelgenubi | neşeli, hafif şakacı, sıcak; biraz yüksek sesle, dışarı seslenir gibi | Hey, selam sana! | Gündüz, şehirde; Jordan motorunu kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
+| yaya/kisa/jordan_laf_1.ogg | Jordan | Zubenelgenubi | rahat, samimi, hafif gülümseyerek; biraz yüksek sesle, dışarı seslenir gibi | Hey, merhaba! | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
+| yaya/kisa/jordan_laf_2.ogg | Jordan | Zubenelgenubi | arkadaşça, rahat, merakla; biraz yüksek sesle, dışarı seslenir gibi | Selam, nasıl gidiyor? | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
+| yaya/kisa/jordan_laf_3.ogg | Jordan | Zubenelgenubi | neşeli, hafif şakacı, sıcak; biraz yüksek sesle, dışarı seslenir gibi | Hey, selam sana! | Gündüz, şehirde; Jordan motorunu ya da arabasını kaldırım kenarında yavaşlatmış ya da durdurmuş, kaldırımdan geçen tanımadığı birine birkaç metre öteden sesleniyor. |
