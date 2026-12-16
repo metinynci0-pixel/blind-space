@@ -96,8 +96,8 @@ def uret(model, ses, metin, ton, kart="", an="", kisa=False):
     Model systemInstruction almazsa eski tek-parça düzene döner. kisa=True: not okunduysa yeniden denemede
     yalnız kısa ton + metin gönderilir."""
     if kisa:
-        yazi = (f"{ton} söyle: " if ton else "Söyle: ") + metin
-        govde = _govde(yazi, ses)
+        # 16 Ara akşam: kısa denemede ton yazıya konunca model onu da okuyordu ("... söyle."); artık yalnız cümle gider.
+        govde = _govde(metin, ses)
     elif model not in SISTEM_YOK:
         sistem = yonerge("", ton, kart, an).rsplit("# METİN", 1)[0].strip()
         sistem += "\n\nKullanıcının gönderdiği metni olduğu gibi seslendir; bu notları asla okuma, bir şey ekleme."
