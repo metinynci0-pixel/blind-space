@@ -150,6 +150,9 @@ def ogg(x, hedef):
     o = json.loads(olc[olc.rindex("{"): olc.rindex("}") + 1])
     filtre = (f"atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:measured_I={o['input_i']}:measured_TP={o['input_tp']}"
               f":measured_LRA={o['input_lra']}:measured_thresh={o['input_thresh']}:offset={o['target_offset']}:linear=true")
+    # CIZIRTI (sahibi 16 Ara): baş ve sonda kısa yumuşatma; kayıt sıfırdan başlayıp sıfırda biter, geçişte tık olmaz.
+    sure = len(x) / ORNEK / 1.25
+    filtre += f",afade=t=in:d=0.02,afade=t=out:st={max(0.0, sure - 0.05):.3f}:d=0.05"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *girdi, "-af", filtre, "-ar", "22050", "-ac", "1",
                     "-c:a", "libvorbis", "-b:a", "32k", str(hedef)], input=x.tobytes(), check=True)
 

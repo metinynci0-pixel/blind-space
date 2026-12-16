@@ -1,5 +1,7 @@
 # Ivy 1 (41 satır: s17 Ivy telefon, gelen arama, vurulduktan sonra ve ayrılış; yönetici dünya denetiminden geçti 16 Ara; SES SABİT: eski kayıtlarla aynı ses)
 
+Model: gemini-3.8-flash-tts
+
 ## Kişiler
 - Ivy: Ivy Chen; yirmili yaşlarının ortasında, mahallede sokakta keman çalan, biraz tuhaf, hayalperest bir genç kadın; şarkılarını insanların ayak seslerinden besteler. SESİ HEP AYNI KALIR: orta perdeli, sıcak, doğal bir kadın sesi; ne ince ne kalın, ne çocuksu ne boğuk; konuşma hızı orta. Duyguyu sesin perdesini değiştirmeden, vurgu, hız ve nefesle verir: heyecanda biraz hızlanır, kırgınlıkta yavaşlar ve alçalır ama ses rengi aynı kalır. Jordan'ı sokakta tanıdı, onun adımlarının ritmine takıldı; ona yakın, şakacı, hafif flörtöz. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur. Söyleyiş: "Jordan" = "Cordın"; "arşe" kemanın yayıdır, açıkça "ar-şe" diye söylenir; "tel" kelimesi açıkça "tel"; "allegro" İtalyanca "allégro"; "detone" Fransızca kökenli müzik terimi, "de-to-ne".
 - Jordan: Jordan Cross; otuzlarında, kurye, motoru olan sakin ve özgüvenli bir adam. SESİ HEP AYNI: orta-kalın, rahat, doğal erkek sesi; az konuşur, kuru bir mizahı var. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur.
