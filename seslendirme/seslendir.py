@@ -246,6 +246,14 @@ def main():
     print("TTS modelleri:", mod, "| anahtar sayısı:", len(ANAHTARLAR))
     if not mod:
         sys.exit("TTS modeli yok")
+    # TEK MODEL (sahibi 16 Ara akşam): paket 'Model: <ad>' satırıyla modelini adlarsa yalnız o kullanılır; kotası bütün
+    # anahtarlarda bitince paket durur, ertesi gün aynı modelle sürer (öteki modele geçmek sesi değiştiriyor).
+    sabit = re.search(r"^Model:\s*(\S+)", paket.read_text(encoding="utf-8"), re.M)
+    if sabit:
+        if sabit.group(1) not in mod:
+            sys.exit(f"Paketin modeli yok: {sabit.group(1)} (var olanlar: {mod})")
+        mod = [sabit.group(1)]
+        print("TEK MODEL:", mod[0])
     rapor = [f"# {paket.stem} raporu", "", "| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |", "|---|---|---|---|---:|---:|---:|---|"]
     sorunlu = 0
     kart = kartlar(paket)
