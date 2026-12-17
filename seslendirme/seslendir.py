@@ -160,7 +160,21 @@ def sessizlik_duzelt(x):
         parca.append(x[i * p: (i + uzun) * p])
         i = j
     kenar = np.zeros(ORNEK // 20, np.int16)
-    return np.concatenate([kenar, *parca, kenar])
+    y = np.concatenate([kenar, *parca, kenar]).astype(float)
+    # TIK (sahibi 17 Ara): sessiz bağlamda (iki yanı -50 dB altı) 10 ms'lik kısa yükselme ya da sert tepe susturulur.
+    q = ORNEK // 100
+    m = len(y) // q
+    if m > 4:
+        db = 20 * np.log10(np.sqrt((y[: m * q].reshape(m, q) ** 2).mean(axis=1)) / 32768 + 1e-9)
+        hp = np.abs(np.diff(y, 2))
+        for i in range(2, m - 2):
+            if db[i - 2] < -50 and db[i + 2] < -50 and (db[i] > -45 or hp[i * q:(i + 1) * q].max() > 1500):
+                a, b, r = max(0, (i - 1) * q), min(len(y), (i + 2) * q), q // 2
+                env = np.zeros(b - a)
+                env[:r] = np.linspace(1, 0, r)
+                env[-r:] = np.linspace(0, 1, r)
+                y[a:b] *= env
+    return y.astype(np.int16)
 
 
 def ogg(x, hedef):
