@@ -127,6 +127,27 @@ def sessizlik_duzelt(x):
     ses = rms > 32768 * 10 ** (-40 / 20)
     if not ses.any():
         return x
+    # CIZIRTI (sahibi 17 Ara): B modeli bazen başa/sona yalıtık bir hışırtı ekler (<=200 ms, düz tayf, iki yanı >=160 ms sessiz); atılır.
+    def _duz(seg):
+        S = np.abs(np.fft.rfft(seg * np.hanning(len(seg)))) + 1e-9
+        return float(np.exp(np.mean(np.log(S))) / np.mean(S))
+    kos = []
+    k = 0
+    while k < n:
+        if ses[k]:
+            m = k
+            while m < n and ses[m]:
+                m += 1
+            kos.append([k, m])
+            k = m
+        else:
+            k += 1
+    while len(kos) > 1 and kos[0][1] - kos[0][0] <= 10 and kos[1][0] - kos[0][1] >= 8 and _duz(x[kos[0][0] * p: kos[0][1] * p].astype(float)) > 0.5:
+        ses[kos[0][0]: kos[0][1]] = False
+        kos.pop(0)
+    while len(kos) > 1 and kos[-1][1] - kos[-1][0] <= 10 and kos[-1][0] - kos[-2][1] >= 8 and _duz(x[kos[-1][0] * p: kos[-1][1] * p].astype(float)) > 0.5:
+        ses[kos[-1][0]: kos[-1][1]] = False
+        kos.pop()
     bas, son = int(np.argmax(ses)), int(n - np.argmax(ses[::-1]))
     parca, i = [], bas
     while i < son:
