@@ -1,5 +1,7 @@
 # Jordan'ın camdan laf atması (3 satır; araçtan yoldan geçene seslenme. Yönetici dünya denetiminden geçti 16 Ara.)
 
+Model: gemini-3.8-flash-tts
+
 ## Kişiler
 - Jordan: Jordan Cross; Otuzlarında, kurye olarak çalışan, motoru olan sakin ve özgüvenli bir adam. Sesi orta-kalın, rahat, az konuşur; şakalarında kuru bir mizah var. Türkçeyi doğal, gündelik İstanbul ağzıyla, Türkçe vurgu ve tonlamayla konuşur. Ad söylenişi: "Cordın".
 
