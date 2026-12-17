@@ -10,7 +10,7 @@
 | yaya/s17/s17_bv_tepki_alayci_2.ogg | Ivy | Laomedeia | önceden | 2.73 | 209 | 17.2 | GEÇTİ |
 | yaya/s17/s17_bv_secim_esprili_1.ogg | Jordan | Zubenelgenubi | önceden | 3.10 | 188 | 16.8 | SORUN: perde |
 | yaya/s17/s17_bv_tepki_esprili_1.ogg | Ivy | Laomedeia | önceden | 1.66 | 165 | 14.5 | SORUN: perde |
-| yaya/s17/s17_bv_tepki_esprili_2.ogg | Ivy | Laomedeia | gemini-3.8-flash-tts | 4.21 | 172 | 14.2 | GEÇTİ |
+| yaya/s17/s17_bv_tepki_esprili_2.ogg | Ivy | Laomedeia | önceden | 4.21 | 172 | 14.2 | GEÇTİ |
 | yaya/s17/s17_bv_secim_sert_1.ogg | Jordan | Zubenelgenubi | önceden | 2.82 | 129 | 16.0 | GEÇTİ |
 | yaya/s17/s17_bv_tepki_sert_1.ogg | Ivy | Laomedeia | önceden | 3.24 | 232 | 15.4 | GEÇTİ |
 | yaya/s17/s17_bv_tepki_sert_2.ogg | Ivy | Laomedeia | önceden | 2.44 | 198 | 16.8 | GEÇTİ |
@@ -19,7 +19,7 @@
 | yaya/s17/s17_bv_betim_1.ogg | Betim | Achird | önceden | 3.53 | 144 | 17.9 | GEÇTİ |
 | yaya/s17/s17_tel_betim_1.ogg | Betim | Achird | önceden | 2.10 | 182 | 18.1 | SORUN: perde |
 | yaya/s17/s17_tel_acilis_1.ogg | Ivy | Laomedeia | önceden | 2.09 | 256 | 11.5 | GEÇTİ |
-| yaya/s17/s17_tel_acilis_2.ogg | Ivy | Laomedeia | gemini-3.8-flash-tts | 5.50 | 215 | 7.6 | GEÇTİ |
+| yaya/s17/s17_tel_acilis_2.ogg | Ivy | Laomedeia | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s17/s17_tel_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 2.44 | 152 | 16.0 | SORUN: perde |
 | yaya/s17/s17_tel_tepki_alayci_1.ogg | Ivy | Laomedeia | önceden | 2.10 | 178 | 16.2 | GEÇTİ |
 | yaya/s17/s17_tel_tepki_alayci_2.ogg | Ivy | Laomedeia | önceden | 2.09 | 222 | 16.3 | GEÇTİ |
@@ -30,7 +30,7 @@
 | yaya/s17/s17_tel_tepki_sert_1.ogg | Ivy | Laomedeia | önceden | 2.73 | 157 | 14.6 | SORUN: perde |
 | yaya/s17/s17_tel_tepki_sert_2.ogg | Ivy | Laomedeia | önceden | 3.00 | 302 | 11.0 | GEÇTİ |
 | yaya/s17/s17_tel_kapanis_1.ogg | Ivy | Laomedeia | önceden | 3.48 | 203 | 16.1 | GEÇTİ |
-| yaya/s17/s17_tel_susma_1.ogg | Ivy | Laomedeia | gemini-3.8-flash-tts | 2.93 | 182 | 13.0 | GEÇTİ |
+| yaya/s17/s17_tel_susma_1.ogg | Ivy | Laomedeia | önceden | 2.93 | 182 | 13.0 | GEÇTİ |
 | yaya/s17/s17_gel_betim_1.ogg | Betim | Achird | önceden | 1.96 | 147 | 16.8 | GEÇTİ |
 | yaya/s17/s17_gel_acilis_1.ogg | Ivy | Laomedeia | önceden | 3.30 | 242 | 11.5 | GEÇTİ |
 | yaya/s17/s17_gel_acilis_2.ogg | Ivy | Laomedeia | önceden | 4.17 | 208 | 14.9 | GEÇTİ |
@@ -44,5 +44,5 @@
 | yaya/s17/s17_gel_susma_1.ogg | Ivy | Laomedeia | önceden | 2.61 | 235 | 16.4 | GEÇTİ |
 | yaya/s17/s17_ayrilis_1.ogg | Ivy | Laomedeia | önceden | 3.53 | 219 | 14.8 | GEÇTİ |
 
-Sorunlu: 9
-Başarılı TTS çağrısı: 3; kota bitti: False
+Sorunlu: 10
+Başarılı TTS çağrısı: 0; kota bitti: True
