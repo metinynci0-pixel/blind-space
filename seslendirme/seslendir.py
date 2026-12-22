@@ -114,7 +114,58 @@ def uret(model, ses, metin, ton, kart="", an="", kisa=False):
         raise
     global URETIM
     URETIM += 1
-    return np.frombuffer(base64.b64decode(c["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), np.int16)
+    return ham_ses(base64.b64decode(c["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
+
+
+def ham_ses(b):
+    """Yanıttaki örnekler. CIZIRTI (22 Ara): 3.8 modellerinde her kaydın sonunda ses olmayan bir ek vardı; WAV gelirse
+    yalnız 'data' bölümü alınır, düz PCM gelirse sondaki ek son_gurultu ile bulunup kesilir."""
+    if b[:4] == b"RIFF" and b[8:12] == b"WAVE":
+        i, veri = 12, b""
+        while i + 8 <= len(b):
+            boy = int.from_bytes(b[i + 4:i + 8], "little")
+            if b[i:i + 4] == b"fmt ":
+                tur, kanal, hiz = (int.from_bytes(b[i + 8 + k:i + 8 + k + n], "little") for k, n in ((0, 2), (2, 2), (4, 4)))
+                bit = int.from_bytes(b[i + 22:i + 24], "little")
+                if (kanal, hiz, bit) != (1, ORNEK, 16) or tur not in (1, 0xFFFE):
+                    raise ValueError(f"beklenmeyen ses biçimi: tür {tur}, {kanal} kanal, {hiz} Hz, {bit} bit")
+            if b[i:i + 4] == b"data":
+                veri = b[i + 8:i + 8 + boy]
+                break
+            i += 8 + boy + boy % 2
+        b = veri
+    x = np.frombuffer(b[:len(b) // 2 * 2], np.int16)
+    k = son_gurultu(x, ORNEK)
+    return x if k is None else x[:k]
+
+
+def son_gurultu(x, hiz):
+    """Son 0,45 sn'de konuşma olmayan beyaz gürültü (yüksek, düz tayf, sert örnek sıçraması) varsa başladığı örnek, yoksa None."""
+    q = hiz // 100
+    y = np.asarray(x, float) / 32768
+    n = len(y) // q
+    if n < 20:
+        return None
+    def bozuk(w):
+        F = np.abs(np.fft.rfft(w * np.hanning(len(w)))) ** 2 + 1e-14
+        return np.sqrt((w ** 2).mean()) > 0.08 and np.exp(np.log(F).mean()) / F.mean() > 0.12 and np.abs(np.diff(w, 2)).max() > 0.9
+    ilk = max(0, n - 45)
+    isaret = [i for i in range(ilk, n) if bozuk(y[i * q:(i + 1) * q])]
+    while any(b - a > 5 for a, b in zip(isaret, isaret[1:])):  # yalnız en sondaki küme: önceki ş/s sesleri konuşmadır
+        isaret = isaret[next(i for i in range(1, len(isaret)) if isaret[i] - isaret[i - 1] > 5):]
+    if len(isaret) < 3:
+        return None
+    # Konuşmanın kendi sert sessizleri (ş, s, ç) kesilmez: ek düz tayflıdır ve ardından sesli konuşma gelmez.
+    def olc(i):
+        w = y[i * q:(i + 2) * q]
+        F = np.abs(np.fft.rfft(w * np.hanning(len(w)))) ** 2 + 1e-14
+        return float(np.sqrt((w ** 2).mean())), float(np.exp(np.log(F).mean()) / F.mean())
+    guclu = [d for g, d in map(olc, range(isaret[0], min(isaret[-1] + 1, n - 1))) if g > 0.08]
+    if not guclu or np.median(guclu) < 0.12 or any(g > 0.01 and d < 0.02 for g, d in map(olc, range(isaret[-1] + 2, n - 1))):
+        return None
+    bas = isaret[0]  # ekin sessizce başlayan ilk parçası da gitsin: önceki 40 ms'nin en sessiz noktası
+    en = [float((y[j * q // 2:(j + 1) * q // 2] ** 2).mean()) for j in range(2 * max(0, bas - 4), 2 * bas)]
+    return (2 * max(0, bas - 4) + int(np.argmin(en))) * q // 2 if en else bas * q
 
 
 def sessizlik_duzelt(x):
@@ -247,6 +298,9 @@ def denetle(dosya, ses, metin):
         sorun.append("sessizlik")
     if hz and (hz < 170 if kadin else hz >= 150):
         sorun.append("perde")
+    # CIZIRTI (22 Ara): bitmiş kayıtta sondaki ek kaldıysa raporda görünsün
+    if son_gurultu(x, 16000) is not None:
+        sorun.append("sonda gürültü")
     return sure, hz, hiz, sorun
 
 
