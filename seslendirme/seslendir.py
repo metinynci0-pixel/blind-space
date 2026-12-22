@@ -324,11 +324,11 @@ def main():
                         break
                     model = adaylar[0]
                     try:
-                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an, kisa)), hedef)
+                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an, kisa or "3.8" in model)), hedef)  # 3.8 notu hep okuyor (22 Ara: 67 ilk denemenin 67'si): doğrudan yalnız cümle, hak ikiye katlanmaz
                         model_adi = model
                     except urllib.error.HTTPError as e:
-                        govde = e.read()[:600].decode(errors="replace")
-                        print("HATA", dosya, model, e.code, govde[:200])
+                        govde = e.read()[:6000].decode(errors="replace")
+                        print("HATA", dosya, model, f"{_ak_al() + 1}. anahtar", e.code, " ".join(re.findall(r'"quota(?:Id|Value)": "[^"]*"', govde)) or govde[:200])
                         if e.code == 429 and ("PerDay" in govde or bekleme >= 4):
                             tukenen.add((_ak_al(), model))  # bu anahtarın bu modeldeki kotası bitti
                         elif e.code == 429:
