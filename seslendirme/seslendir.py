@@ -185,6 +185,10 @@ def ogg(x, hedef):
     o = json.loads(olc[olc.rindex("{"): olc.rindex("}") + 1])
     filtre = (f"atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:measured_I={o['input_i']}:measured_TP={o['input_tp']}"
               f":measured_LRA={o['input_lra']}:measured_thresh={o['input_thresh']}:offset={o['target_offset']}:linear=true")
+    if "inf" in str(o["input_i"]):  # 0,4 sn'den kısa tek sözcük: loudnorm ölçemez, düz kazanç uygulanır (22 Ara)
+        y = x.astype(float) / 32768
+        k = min(10 ** (-19 / 20) / max(float(np.sqrt((y ** 2).mean())), 1e-6), 10 ** (-1.5 / 20) / max(float(np.abs(y).max()), 1e-6))
+        filtre = f"atempo=1.25,volume={k:.4f}"
     # CIZIRTI (sahibi 16 Ara): baş ve sonda kısa yumuşatma; kayıt sıfırdan başlayıp sıfırda biter, geçişte tık olmaz.
     sure = len(x) / ORNEK / 1.25
     filtre += f",afade=t=in:d=0.02,afade=t=out:st={max(0.0, sure - 0.05):.3f}:d=0.05"
