@@ -2,29 +2,29 @@
 
 | Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |
 |---|---|---|---|---:|---:|---:|---|
-| yaya/s25/s25_b1_acilis_1.ogg | Martha | Sulafat | önceden | 4.01 | 208 | 14.2 | GEÇTİ |
-| yaya/s25/s25_b1_acilis_2.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.20 | 208 | 10.7 | GEÇTİ |
-| yaya/s25/s25_b1_tepki_alayci_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.35 | 205 | 12.9 | GEÇTİ |
-| yaya/s25/s25_b1_tepki_esprili_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.46 | 208 | 15.0 | GEÇTİ |
-| yaya/s25/s25_b1_tepki_sert_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.99 | 196 | 15.1 | GEÇTİ |
-| yaya/s25/s25_b1_kapanis_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.15 | 189 | 16.1 | GEÇTİ |
-| yaya/s25/s25_b2_tanima_iyi_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.08 | 195 | 14.6 | GEÇTİ |
-| yaya/s25/s25_b2_tanima_notr_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.89 | 198 | 17.0 | GEÇTİ |
-| yaya/s25/s25_b2_tanima_kotu_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.61 | 205 | 14.1 | GEÇTİ |
-| yaya/s25/s25_b2_acilis_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.07 | 190 | 15.6 | GEÇTİ |
-| yaya/s25/s25_b2_acilis_2.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.04 | 172 | 15.6 | GEÇTİ |
-| yaya/s25/s25_b2_tepki_alayci_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.05 | 208 | 13.1 | GEÇTİ |
-| yaya/s25/s25_b2_tepki_esprili_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.01 | 208 | 14.6 | GEÇTİ |
-| yaya/s25/s25_b2_tepki_sert_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.97 | 208 | 15.5 | GEÇTİ |
-| yaya/s25/s25_b2_kapanis_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.52 | 186 | 15.9 | GEÇTİ |
-| yaya/s25/s25_b3_tanima_iyi_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_tanima_notr_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_tanima_kotu_1.ogg | Martha | Sulafat | önceden | 3.18 | 203 | 17.0 | GEÇTİ |
-| yaya/s25/s25_b3_acilis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_acilis_2.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_tepki_alayci_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_tepki_esprili_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_b3_tepki_sert_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| yaya/s25/s25_b1_acilis_1.ogg | Martha | Sulafat | önceden | 3.87 | 209 | 14.7 | GEÇTİ |
+| yaya/s25/s25_b1_acilis_2.ogg | Martha | Sulafat | önceden | 4.07 | 206 | 11.1 | GEÇTİ |
+| yaya/s25/s25_b1_tepki_alayci_1.ogg | Martha | Sulafat | önceden | 4.23 | 205 | 13.3 | GEÇTİ |
+| yaya/s25/s25_b1_tepki_esprili_1.ogg | Martha | Sulafat | önceden | 3.33 | 212 | 15.6 | GEÇTİ |
+| yaya/s25/s25_b1_tepki_sert_1.ogg | Martha | Sulafat | önceden | 2.85 | 190 | 15.8 | GEÇTİ |
+| yaya/s25/s25_b1_kapanis_1.ogg | Martha | Sulafat | önceden | 4.04 | 190 | 16.6 | GEÇTİ |
+| yaya/s25/s25_b2_tanima_iyi_1.ogg | Martha | Sulafat | önceden | 2.96 | 196 | 15.2 | GEÇTİ |
+| yaya/s25/s25_b2_tanima_notr_1.ogg | Martha | Sulafat | önceden | 2.75 | 199 | 17.8 | GEÇTİ |
+| yaya/s25/s25_b2_tanima_kotu_1.ogg | Martha | Sulafat | önceden | 3.50 | 205 | 14.6 | GEÇTİ |
+| yaya/s25/s25_b2_acilis_1.ogg | Martha | Sulafat | önceden | 2.98 | 189 | 16.1 | GEÇTİ |
+| yaya/s25/s25_b2_acilis_2.ogg | Martha | Sulafat | önceden | 3.94 | 172 | 16.0 | GEÇTİ |
+| yaya/s25/s25_b2_tepki_alayci_1.ogg | Martha | Sulafat | önceden | 2.90 | 208 | 13.8 | GEÇTİ |
+| yaya/s25/s25_b2_tepki_esprili_1.ogg | Martha | Sulafat | önceden | 2.88 | 208 | 15.3 | GEÇTİ |
+| yaya/s25/s25_b2_tepki_sert_1.ogg | Martha | Sulafat | önceden | 2.84 | 208 | 16.2 | GEÇTİ |
+| yaya/s25/s25_b2_kapanis_1.ogg | Martha | Sulafat | önceden | 4.38 | 186 | 16.4 | GEÇTİ |
+| yaya/s25/s25_b3_tanima_iyi_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.41 | 203 | 16.6 | GEÇTİ |
+| yaya/s25/s25_b3_tanima_notr_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.32 | 208 | 19.9 | GEÇTİ |
+| yaya/s25/s25_b3_tanima_kotu_1.ogg | Martha | Sulafat | önceden | 3.09 | 203 | 17.5 | GEÇTİ |
+| yaya/s25/s25_b3_acilis_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 4.80 | 186 | 15.6 | GEÇTİ |
+| yaya/s25/s25_b3_acilis_2.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 5.89 | 198 | 16.0 | GEÇTİ |
+| yaya/s25/s25_b3_tepki_alayci_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.26 | 198 | 16.6 | GEÇTİ |
+| yaya/s25/s25_b3_tepki_esprili_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 3.93 | 190 | 17.1 | GEÇTİ |
+| yaya/s25/s25_b3_tepki_sert_1.ogg | Martha | Sulafat | gemini-3.8-flash-lite-tts | 2.82 | 213 | 16.0 | GEÇTİ |
 | yaya/s25/s25_b3_kapanis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_bv_acilis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_bv_acilis_2.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
@@ -37,7 +37,7 @@
 | yaya/s25/s25_bv_tepki_sert_2.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_bv_kapanis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_bv_susma_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s25/s25_tel_acilis_1.ogg | Martha | Sulafat | önceden | 4.29 | 193 | 14.9 | GEÇTİ |
+| yaya/s25/s25_tel_acilis_1.ogg | Martha | Sulafat | önceden | 4.17 | 195 | 15.3 | GEÇTİ |
 | yaya/s25/s25_tel_acilis_2.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_tel_tepki_alayci_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_tel_tepki_alayci_2.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
@@ -55,7 +55,7 @@
 | yaya/s25/s25_gel_kapanis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_gel_susma_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s25/s25_ayrilis_1.ogg | Martha | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s27/s27_b1_acilis_1.ogg | Celeste | Achernar | önceden | 4.03 | 193 | 13.9 | GEÇTİ |
+| yaya/s27/s27_b1_acilis_1.ogg | Celeste | Achernar | önceden | 3.94 | 193 | 14.2 | GEÇTİ |
 | yaya/s27/s27_b1_acilis_2.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_b1_tepki_alayci_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_b1_tepki_esprili_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
@@ -70,7 +70,7 @@
 | yaya/s27/s27_b2_tepki_alayci_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_b2_tepki_esprili_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_b2_tepki_sert_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s27/s27_b2_kapanis_1.ogg | Celeste | Achernar | önceden | 4.23 | 333 | 12.3 | GEÇTİ |
+| yaya/s27/s27_b2_kapanis_1.ogg | Celeste | Achernar | önceden | 4.08 | 333 | 12.7 | GEÇTİ |
 | yaya/s27/s27_bv_acilis_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_bv_acilis_2.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_bv_acilis_3.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
@@ -85,7 +85,7 @@
 | yaya/s27/s27_tel_acilis_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_tel_acilis_2.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_tel_tepki_alayci_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s27/s27_tel_tepki_alayci_2.ogg | Celeste | Achernar | önceden | 3.97 | 225 | 15.4 | GEÇTİ |
+| yaya/s27/s27_tel_tepki_alayci_2.ogg | Celeste | Achernar | önceden | 3.86 | 225 | 15.8 | GEÇTİ |
 | yaya/s27/s27_tel_tepki_esprili_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_tel_tepki_esprili_2.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s27/s27_tel_tepki_sert_1.ogg | Celeste | Achernar | - | - | - | - | ÜRETİLEMEDİ |
@@ -114,7 +114,7 @@
 | yaya/s28/s28_b2_tepki_alayci_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_b2_tepki_esprili_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_b2_tepki_sert_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_b2_kapanis_1.ogg | Augie | Puck | önceden | 3.20 | 117 | 15.9 | GEÇTİ |
+| yaya/s28/s28_b2_kapanis_1.ogg | Augie | Puck | önceden | 3.09 | 117 | 16.5 | GEÇTİ |
 | yaya/s28/s28_bv_acilis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_bv_acilis_2.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_bv_acilis_3.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
@@ -129,7 +129,7 @@
 | yaya/s28/s28_tel_acilis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_tel_acilis_2.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_tel_tepki_alayci_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_tel_tepki_alayci_2.ogg | Augie | Puck | önceden | 2.54 | 134 | 18.5 | GEÇTİ |
+| yaya/s28/s28_tel_tepki_alayci_2.ogg | Augie | Puck | önceden | 2.39 | 134 | 19.6 | GEÇTİ |
 | yaya/s28/s28_tel_tepki_esprili_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_tel_tepki_esprili_2.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_tel_tepki_sert_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
@@ -145,5 +145,5 @@
 | yaya/s28/s28_gel_susma_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 | yaya/s28/s28_ayrilis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
 
-Sorunlu: 120
-Başarılı TTS çağrısı: 14; kota bitti: True
+Sorunlu: 113
+Başarılı TTS çağrısı: 7; kota bitti: True
