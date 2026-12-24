@@ -228,23 +228,28 @@ def sessizlik_duzelt(x):
     return y.astype(np.int16)
 
 
+# SAHNE KAYDI (24 Ara): paketteki 'Akış: doğal' satırı hızlandırmayı ve iç sessizlik kısaltmasını kapatır; bekleyişler oyuncunundur.
+DOGAL = False
+
+
 def ogg(x, hedef):
+    hiz = 1.0 if DOGAL else 1.25
     hedef.parent.mkdir(parents=True, exist_ok=True)
     girdi = ["-f", "s16le", "-ar", str(ORNEK), "-ac", "1", "-i", "-"]
-    olc = subprocess.run(["ffmpeg", "-hide_banner", *girdi, "-af", "atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:print_format=json",
+    olc = subprocess.run(["ffmpeg", "-hide_banner", *girdi, "-af", f"atempo={hiz},loudnorm=I=-19:TP=-1.5:LRA=11:print_format=json",
                           "-f", "null", "-"], input=x.tobytes(), capture_output=True).stderr.decode(errors="replace")
     o = json.loads(olc[olc.rindex("{"): olc.rindex("}") + 1])
-    filtre = (f"atempo=1.25,loudnorm=I=-19:TP=-1.5:LRA=11:measured_I={o['input_i']}:measured_TP={o['input_tp']}"
+    filtre = (f"atempo={hiz},loudnorm=I=-19:TP=-1.5:LRA=11:measured_I={o['input_i']}:measured_TP={o['input_tp']}"
               f":measured_LRA={o['input_lra']}:measured_thresh={o['input_thresh']}:offset={o['target_offset']}:linear=true")
     if "inf" in str(o["input_i"]):  # 0,4 sn'den kısa tek sözcük: loudnorm ölçemez, düz kazanç uygulanır (22 Ara)
         y = x.astype(float) / 32768
         k = min(10 ** (-19 / 20) / max(float(np.sqrt((y ** 2).mean())), 1e-6), 10 ** (-1.5 / 20) / max(float(np.abs(y).max()), 1e-6))
-        filtre = f"atempo=1.25,volume={k:.4f}"
+        filtre = f"atempo={hiz},volume={k:.4f}"
     # CIZIRTI (sahibi 16 Ara): baş ve sonda kısa yumuşatma; kayıt sıfırdan başlayıp sıfırda biter, geçişte tık olmaz.
-    sure = len(x) / ORNEK / 1.25
+    sure = len(x) / ORNEK / hiz
     filtre += f",afade=t=in:d=0.02,afade=t=out:st={max(0.0, sure - 0.05):.3f}:d=0.05"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *girdi, "-af", filtre, "-ar", "22050", "-ac", "1",
-                    "-c:a", "libvorbis", "-b:a", "32k", str(hedef)], input=x.tobytes(), check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *girdi, "-af", filtre, "-ar", "24000" if DOGAL else "22050", "-ac", "1",
+                    "-c:a", "libvorbis", "-b:a", "80k" if DOGAL else "32k", str(hedef)], input=x.tobytes(), check=True)
 
 
 def pcm16k(dosya):
@@ -327,6 +332,8 @@ def main():
     if not ANAHTAR:
         sys.exit("GEMINI ANAHTARI YOK (depo ayarları > Secrets > GEMINI_API_KEY)")
     paket = pathlib.Path(sys.argv[1])
+    global DOGAL
+    DOGAL = bool(re.search(r"^Akış:\s*doğal", paket.read_text(encoding="utf-8"), re.M)) if paket.exists() else False
     if paket.stem == "anahtar_sina":  # her anahtarı model listesiyle dener (TTS kotası harcamaz)
         global _ak
         for i in range(len(ANAHTARLAR)):
@@ -378,7 +385,7 @@ def main():
                         break
                     model = adaylar[0]
                     try:
-                        ogg(sessizlik_duzelt(uret(model, ses, metin, ton, kart.get(kisi, ""), an, kisa or "3.8" in model)), hedef)  # 3.8 notu hep okuyor (22 Ara: 67 ilk denemenin 67'si): doğrudan yalnız cümle, hak ikiye katlanmaz
+                        ogg((lambda h: h if DOGAL else sessizlik_duzelt(h))(uret(model, ses, metin, ton, kart.get(kisi, ""), an, kisa or "3.8" in model)), hedef)  # 3.8 notu hep okuyor (22 Ara: 67 ilk denemenin 67'si): doğrudan yalnız cümle, hak ikiye katlanmaz
                         model_adi = model
                     except urllib.error.HTTPError as e:
                         govde = e.read()[:6000].decode(errors="replace")
