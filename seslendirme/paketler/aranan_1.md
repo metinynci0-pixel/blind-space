@@ -5,7 +5,7 @@ Akış: doğal
 
 ## Kişiler
 - Meraklı kadın: Otuzlarında sıradan bir kadın. Hevesli, gördüğünü anlatmaya can atan, hızlı konuşan.
-- Nadine: 34 yaşında kadın, silahlı soyguncu. Alçak, soğukkanlı, hiç yükselmeyen bir ses; tehdit ederken bile sakin. Korkusunu göstermez.
+- Nadine: 34 yaşında kadın, silahlı soyguncu. Sesi açıkça kadın; soğukkanlı, hiç yükselmeyen, yavaş konuşan; tehdit ederken bile sakin. Korkusunu göstermez.
 - Dükkâncı kadın: Ellilerinde esnaf kadın. Tok, güngörmüş, az ve öz konuşur.
 - Şaşkın kadın: Yirmilerinin sonunda bir kadın, az önce malı çalınmış. Telaşlı, öfkeyle ağlamak arasında.
 - Tessa: 21 yaşında genç kadın, araba çalan haylaz biri. Hızlı, cıvıl cıvıl, soluk soluğa; suçunu şaka gibi anlatır.
@@ -42,8 +42,8 @@ Akış: doğal
 | Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
 |---|---|---|---|---|---|
 | polis_aranan/polis_aranan_nadine_01.ogg | Meraklı kadın | Callirrhoe | sesi hâlâ şaşkın; "hiç titremedi" derken tüyleri ürperir, sonra yönü net söyler | Kasaya silah doğrulttu, sesi hiç titremedi. Benzinliğe doğru yürüdü, acelesi yok gibiydi. | Az önce markette soygunu görmüş, polise anlatıyor. |
-| polis_aranan/polis_aranan_nadine_02.ogg | Nadine | Gacrux | alçak ve sakin tehdit; bağırmaz, tetiğe hazır | Bir adım daha atarsan pişman olursun, memur. | Benzinlikte polisle yüz yüze, silahı elinde. |
-| polis_aranan/polis_aranan_nadine_03.ogg | Nadine | Gacrux | yenilgiyi soğukkanlı kabullenir, ucunda acı bir gülümseme | Tamam. Bu seferlik sen kazandın. | Kelepçe takıldı. |
+| polis_aranan/polis_aranan_nadine_02.ogg | Nadine | Autonoe | alçak ve sakin tehdit; bağırmaz, tetiğe hazır | Bir adım daha atarsan pişman olursun, memur. | Benzinlikte polisle yüz yüze, silahı elinde. |
+| polis_aranan/polis_aranan_nadine_03.ogg | Nadine | Autonoe | yenilgiyi soğukkanlı kabullenir, ucunda acı bir gülümseme | Tamam. Bu seferlik sen kazandın. | Kelepçe takıldı. |
 | polis_aranan/polis_aranan_nadine_04.ogg | Dükkâncı kadın | Sulafat | korkusu yeni geçmiş, derin bir nefesle rahatlar; "Sağ ol" içten | Akşam eve nasıl gideceğimi düşünüyordum. Sağ ol. | Soyulan marketin kasiyeri; soyguncu yakalandı. |
 | polis_aranan/polis_aranan_tessa_01.ogg | Şaşkın kadın | Aoede | feryat eder gibi başlar, sonra umutla acele ettirir | Benim arabam! Anahtar üstündeydi. Daha yeni gazladı, fazla uzaklaşmış olamaz! | Arabası gözünün önünde çalındı, polise bağırıyor. |
 | polis_aranan/polis_aranan_tessa_02.ogg | Tessa | Leda | koşarken soluk soluğa, yüzsüzce şirinlik yapar | Ödünç aldım ya, geri getirecektim! | Çaldığı arabadan indi, polisten kaçıyor. |
@@ -66,7 +66,7 @@ Akış: doğal
 | polis_aranan/polis_aranan_sheila_04.ogg | Tedirgin kadın | Achernar | alınmış, soğuk ama gergin | Beni kiminle karıştırdın? Kimliğim burada. | Gece kulübünün kapısında yanlış kişi sanıldı. |
 | polis_aranan/polis_aranan_sheila_05.ogg | Sheila | Erinome | fazla rahat, sahte bir kahkahaya yakın; altında tedirginlik | Muhasebe mi? Ben hesap kitaptan hiç anlamam. | Aranan kadın kendisi, tanınmamaya çalışıyor. |
 | polis_aranan/polis_aranan_sheila_06.ogg | Sheila | Erinome | kendine kızar, alçak sesle; son cümlede gizli bir gurur | Defteri yakmalıydım. Her kuruşu yazmıştım. | Defter çantasında bulundu. |
-| polis_aranan/polis_aranan_sheila_07.ogg | Dertli adam | Alnilam | haftalardır taşıdığı korku kalkar, derin nefes | Açığı benden bileceklerdi. Adımı temize çıkardın. | Veznenin şefi, suç üstüne kalacaktı. |
+| polis_aranan/polis_aranan_sheila_07.ogg | Dertli adam | Alnilam | "çıkardın" sözünün son sesi net; haftalardır taşıdığı korku kalkar, derin nefes | Açığı benden bileceklerdi. Adımı temize çıkardın. | Veznenin şefi, suç üstüne kalacaktı. |
 | polis_aranan/polis_aranan_ramona_01.ogg | Tedirgin kadın | Achernar | çekinerek, utanarak; kısık | Ona borcum var. Konuşursam televizyonumu alır. | Polis tefeciyi sordu, ona borçlu. |
 | polis_aranan/polis_aranan_ramona_02.ogg | Tedirgin kadın | Achernar | cesaretini toplar, çabuk söyler | Alacak toplamaya çamaşırhaneye gider. Hep kapının önünde bekler. | Adının geçmeyeceğine söz aldı. |
 | polis_aranan/polis_aranan_ramona_03.ogg | Ramona | Sulafat | bıkkın, umursamaz, polise yukarıdan bakar | Kaçacak yaşta mıyım ben? Çamaşırım bitsin, geliyorum. | Çamaşırhanede bulundu, kaçmıyor. |
