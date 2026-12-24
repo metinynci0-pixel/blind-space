@@ -8,6 +8,7 @@ Model: gemini-3.8-flash-tts
 - Monique: Monique Duval; kırklarının başında boşanma avukatı kadın. Sesi olgun, sıcak, orta-kalın, kendinden emin; zeki, hazırcevap, dik durur; korkunca bile dilini tutmaz, mizahı incedir. Kız çocuğu gibi değil, yetişkin bir kadın. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
 - Betim: Anlatıcı; orta yaşlı erkek. Sesi sakin, yakın, ölçülü; olanı yaşatır, oynamaz. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
 - Lou: Lou Petrakis; yaşlı, iri yarı bir garajcı. Sesi tok, kalın, kuru, sert; az konuşur, sözlerini tartar.
+- Kadın satıcı: Genç kadın; neşeli, cilveli, hazırcevap. Sesi genç, parlak, sıcak.
 
 | Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
 |---|---|---|---|---|---|
@@ -26,3 +27,6 @@ Model: gemini-3.8-flash-tts
 | kimlik_lou_1.ogg | Lou | Charon | tok, kuru, sakin | Bu Vespa... SS180. Bu şehirde bunun bir tanesi vardı. | Garajında, yüz yüze konuşuyor. |
 | kimlik_lou_2.ogg | Lou | Charon | tok, kuru, sakin | Cesaretin var. Bu iyi değil. Ama al. | Garajında, yüz yüze konuşuyor. |
 | kimlik_lou_3.ogg | Lou | Charon | tok, kuru, sakin | Benim. Daniel'in oğlunu gördüm. | Garajında, yüz yüze konuşuyor. |
+| kimlik_leda_1.ogg | Kadın satıcı | Leda | cilveli, canlı | Güneşte beynin erimeden önce çilekli mi istersin limonlu mu? | Sahilde tezgâhının başında, yüz yüze konuşuyor. |
+| kimlik_leda_2.ogg | Kadın satıcı | Leda | alaycı, canlı | Gerçi senin gibi birine vanilya da gitmez, fazla masum kalır. | Sahilde tezgâhının başında, yüz yüze konuşuyor. |
+| kimlik_leda_3.ogg | Kadın satıcı | Leda | kibirli, canlı | Hey, oyunculuk sadece sahnede olmaz. Hayat bir rol. | Sahilde tezgâhının başında, yüz yüze konuşuyor. |
