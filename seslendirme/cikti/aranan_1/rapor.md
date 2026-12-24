@@ -1,0 +1,130 @@
+# aranan_1 raporu
+
+| Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |
+|---|---|---|---|---:|---:|---:|---|
+| polis_aranan/polis_aranan_nadine_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 6.28 | 190 | 11.8 | GEÇTİ |
+| polis_aranan/polis_aranan_nadine_02.ogg | Nadine | Gacrux | gemini-3.8-flash-tts | 3.02 | 132 | 11.9 | SORUN: perde |
+| polis_aranan/polis_aranan_nadine_03.ogg | Nadine | Gacrux | gemini-3.8-flash-tts | 1.99 | 144 | 13.0 | SORUN: perde |
+| polis_aranan/polis_aranan_nadine_04.ogg | Dükkâncı kadın | Sulafat | gemini-3.8-flash-tts | 3.05 | 193 | 13.1 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_01.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 5.09 | 320 | 12.6 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_02.ogg | Tessa | Leda | gemini-3.8-flash-tts | 2.23 | 291 | 12.5 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_03.ogg | Tessa | Leda | gemini-3.8-flash-tts | 3.02 | 216 | 10.9 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_04.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 3.15 | 176 | 15.3 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_01.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.38 | 222 | 18.1 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_02.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 6.76 | 189 | 12.1 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_03.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 5.64 | 205 | 10.1 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_04.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 2.87 | 250 | 13.2 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_05.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 3.81 | 208 | 9.2 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_06.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 3.38 | 178 | 11.3 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_07.ogg | Dükkâncı kadın | Sulafat | gemini-3.8-flash-tts | 3.71 | 190 | 14.6 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_irma_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 5.17 | 195 | 14.1 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_02.ogg | Irma | Despina | gemini-3.8-flash-tts | 3.24 | 200 | 11.7 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_03.ogg | Irma | Despina | gemini-3.8-flash-tts | 3.05 | 239 | 13.1 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_04.ogg | Dertli adam | Alnilam | gemini-3.8-flash-tts | 3.29 | 137 | 15.5 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 5.62 | 163 | 13.7 | SORUN: perde |
+| polis_aranan/polis_aranan_sheila_02.ogg | Rahat adam | Umbriel | gemini-3.8-flash-tts | 3.43 | 146 | 14.9 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_sheila_03.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 2.42 | 205 | 10.3 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_04.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.34 | 267 | 15.4 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_05.ogg | Sheila | Erinome | gemini-3.8-flash-tts | 3.56 | 188 | 10.1 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_06.ogg | Sheila | Erinome | gemini-3.8-flash-tts | 3.10 | 195 | 11.6 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_07.ogg | Dertli adam | Alnilam | gemini-3.8-flash-tts | 3.09 | 151 | 13.6 | SORUN: perde |
+| polis_aranan/polis_aranan_ramona_01.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.62 | 208 | 14.9 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_02.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 3.92 | 216 | 14.0 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_03.ogg | Ramona | Sulafat | gemini-3.8-flash-tts | 3.86 | 195 | 11.4 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_04.ogg | Ramona | Sulafat | gemini-3.8-flash-tts | 2.31 | 216 | 12.6 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_05.ogg | Neşeli adam | Sadaltager | gemini-3.8-flash-tts | 3.01 | 148 | 13.6 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_01.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 4.58 | 271 | 12.7 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_02.ogg | Faye | Zephyr | gemini-3.8-flash-tts | 1.35 | 281 | 13.4 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_03.ogg | Faye | Zephyr | gemini-3.8-flash-tts | 1.64 | 179 | 12.8 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_04.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 2.96 | 271 | 12.8 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 6.42 | 170 | 13.2 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_02.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 3.49 | 203 | 10.6 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_03.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 2.07 | 254 | 11.6 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_04.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 1.99 | 242 | 17.1 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_05.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 3.01 | 213 | 12.3 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_06.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_joyce_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_joyce_02.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_joyce_03.ogg | Joyce | Pulcherrima | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_joyce_04.ogg | Joyce | Pulcherrima | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_joyce_05.ogg | Neşeli adam | Sadaltager | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_bonnie_01.ogg | Meraklı kadın | Callirrhoe | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_bonnie_02.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_bonnie_03.ogg | Bonnie | Laomedeia | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_bonnie_04.ogg | Bonnie | Laomedeia | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_bonnie_05.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_paige_01.ogg | Meraklı kadın | Callirrhoe | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_paige_02.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_paige_03.ogg | Paige | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_paige_04.ogg | Paige | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_paige_05.ogg | Neşeli adam | Sadaltager | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_01.ogg | Şaşkın kadın | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_02.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_03.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_04.ogg | Curtis | Schedar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_05.ogg | Curtis | Schedar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_curtis_06.ogg | Şaşkın kadın | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_shane_01.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_shane_02.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_shane_03.ogg | Shane | Puck | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_shane_04.ogg | Shane | Puck | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_shane_05.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_darnell_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_darnell_02.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_darnell_03.ogg | Darnell | Achird | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_darnell_04.ogg | Darnell | Achird | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_darnell_05.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_01.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_02.ogg | Clyde | Algieba | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_03.ogg | Clyde | Algieba | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_04.ogg | Clyde | Algieba | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_05.ogg | Clyde | Algieba | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_clyde_06.ogg | Neşeli adam | Sadaltager | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_perry_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_perry_02.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_perry_03.ogg | Perry | Fenrir | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_perry_04.ogg | Perry | Fenrir | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_perry_05.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_calvin_01.ogg | Şaşkın kadın | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_calvin_02.ogg | Calvin | Sadachbia | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_calvin_03.ogg | Calvin | Sadachbia | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_calvin_04.ogg | Şaşkın kadın | Aoede | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_dwight_01.ogg | Meraklı kadın | Callirrhoe | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_dwight_02.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_dwight_03.ogg | Dwight | Algenib | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_dwight_04.ogg | Dwight | Algenib | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_dwight_05.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_elliot_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_elliot_02.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_elliot_03.ogg | Elliot | Charon | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_elliot_04.ogg | Elliot | Charon | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_elliot_05.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_01.ogg | Meraklı kadın | Callirrhoe | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_02.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_03.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_04.ogg | Lyle | Iapetus | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_05.ogg | Lyle | Iapetus | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_lyle_06.ogg | Neşeli adam | Sadaltager | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_troy_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_troy_02.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_troy_03.ogg | Troy | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_troy_04.ogg | Troy | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_troy_05.ogg | Neşeli adam | Sadaltager | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_alvin_01.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_alvin_02.ogg | Alvin | Orus | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_alvin_03.ogg | Alvin | Orus | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_alvin_04.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_rosalind_01.ogg | Meraklı kadın | Callirrhoe | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_rosalind_02.ogg | Rahat adam | Umbriel | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_rosalind_03.ogg | Rosalind | Kore | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_rosalind_04.ogg | Rosalind | Kore | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_rosalind_05.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_01.ogg | Dükkâncı kadın | Sulafat | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_06.ogg | Komiser | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_02.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_03.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_04.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_genel_05.ogg | Telsiz | Iapetus | - | - | - | - | ÜRETİLEMEDİ |
+
+Sorunlu: 92
+Başarılı TTS çağrısı: 40; kota bitti: True
