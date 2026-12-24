@@ -1,6 +1,6 @@
 # gorev2_anlatici
 
-Model: gemini-3.1-flash-tts-preview
+Model: BEKLE-once-kimlik-denemesi
 
 ## Kişiler
 - Betim: Anlatıcı; orta yaşlı erkek. Sesi sakin, yakın, ölçülü; olanı yaşatır, oynamaz. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
