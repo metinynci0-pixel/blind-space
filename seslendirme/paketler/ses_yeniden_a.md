@@ -1,6 +1,6 @@
 # Aynı kişinin sesine uymayan 12 söz, yeniden
 
-Model: gemini-2.5-flash-preview-tts
+Model: gemini-3.1-flash-tts-preview
 
 ## Kişiler
 - Jordan: Jordan Cross; otuzlarında motosikletli kurye. Sesi kalın, alçak perdeli, göğüsten gelen, rahat; az konuşur, kuru bir mizahı var, hiç bağırmaz. Gündelik İstanbul ağzı. Bütün satırlarda AYNI adam, aynı ses.
