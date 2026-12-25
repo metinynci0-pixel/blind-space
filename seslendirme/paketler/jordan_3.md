@@ -1,6 +1,6 @@
 # jordan_3: sokak kişileri
 
-Model: gemini-3.1-flash-tts-preview
+Model: gemini-3.8-flash-tts
 
 ## Kişiler
 - Jordan: Jordan Cross; otuzlarında, sakin ve özgüvenli bir adam. Sesi kalın, alçak perdeli, göğüsten gelen; kuru bir mizahı var, az konuşur, bağırmaz. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur.
