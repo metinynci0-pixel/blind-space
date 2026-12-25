@@ -1,11 +1,10 @@
 # Roz: tek nefeste sahne gösterisi
 
-Model: gemini-3.8-flash-tts (başka model yok)
-Ses: Leda (başka ses yok)
+Ses: Leda (başka ses yok; dört okunuş da aynı araçla)
 Kayıt: aynı metnin 4 ayrı tam okunuşu, her biri tek istekte, baştan sona
 Yer: seslendirme/cikti/roz_yorum/roz_1.wav, roz_2.wav, roz_3.wav, roz_4.wav ve rapor.md
 
-## Yönerge (yalnız systemInstruction alanına; asla okunmaz)
+## Yönerge (yalnız yönlendirme; asla sesli okunmaz)
 
 Konuşan Roz: otuzlu yaşlarında bir KADIN; canlı, sıcak, zeki bir komedyen. Küçük, dolu bir komedi kulübünde sahnede, elinde mikrofon. Okumaz, karşısındaki insanlara anlatır: onlara döner, sorar, takılır, cevap bekler. Doğal, akıcı, hızlıca bir konuşma temposu. Kimseyi başka sesle taklit etmez, herkesin sözünü kendi sesiyle söyler. Duygusu olayla değişir: başta muzip; yorumu didiklerken gitgide daha çok şaşırır; "beni yapan adam görme engelli" derken birden sakinleşir; salonun sessizliğiyle eğlenir; "Bu kaç?" sözüne kızar; yalnız "MEMNUN OLDUM" gerçekten yüksek sestir; lokantada onun adına sinirlenir; "ben otobüs bekliyordum" bezgin ve kuru; oyunu anlatırken sıcak ve gururlu; arkadaşın sözleri küçümseyen; "Sen ne iş yapıyorsun abi?" masum ve yavaş; "o işi de sen yapmıyorsun" çok kuru; arkadaş kapıda dönünce biraz utangaç; son cümle alçak, sakin, tatlı, gülmemek için kendini tutarak. Toplam 100 ile 125 saniye. [long pause] salonun gülmesi için susmaktır, okunmaz.
 
