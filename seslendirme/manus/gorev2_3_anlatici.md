@@ -11,9 +11,9 @@ Türkçe. Elindeki en iyi, en doğal konuşan modeli kullan. Ses adları kesindi
 3. Duygu; sözde, hızda, nefeste ve duraktadır. Ses hep aynı kişinin sesi kalır: inceltme, kalınlaştırma, taklit yok. Fısıltı istenen yerde alçak sesle söyle, sesi tamamen kaybetme.
 4. Müzik, efekt, yankı, telefon süzgeci yok. Başta ve sonda en çok çeyrek saniye sessizlik; ilk ve son hece kesilmez.
 5. Okunuşlar: Jordan "Cordın", Marcus "Markıs", Monique "Monik", Duval "Düval", Daniel "Denyıl", Lou "Lu", Midtown "Midtavn", Vespa "Vespa".
-6. Dosyalar: OGG Vorbis, 48000 Hz, tek kanal; aşağıdaki adlarla `seslendirme/cikti/manus_gorev2/` klasörüne. Var olan başka hiçbir dosyaya dokunma.
-7. Her 20 sözde bir ana dala (main) gönder; her gönderinin açıklamasında [skip ci] yazsın.
-8. Bitince hepsini kendin dinle ya da yazıya dök; yanlış, eksik ya da fazla söz olanı yeniden üret. `seslendirme/cikti/manus_gorev2/rapor_3.md` dosyasına kişi başına kullandığın ses adını, biten söz sayısını ve olmayanları yaz.
+6. Dosyalar: OGG Vorbis, 48000 Hz, tek kanal; adlar aşağıdaki gibi, hiç değişmeden.
+7. Hiçbir depoya yazma, hiçbir yere gönderme. Bitince bütün kayıtları tek bir zip dosyasında (`sesler_3.zip`) bu sohbette indirilebilir ek olarak ver.
+8. Zip'ten önce hepsini kendin dinle ya da yazıya dök; yanlış, eksik ya da fazla söz olanı yeniden üret. Zip'in içine `rapor_3.md` koy: kişi başına kullandığın ses adı, biten söz sayısı, olmayanlar.
 
 ## Sözler
 
