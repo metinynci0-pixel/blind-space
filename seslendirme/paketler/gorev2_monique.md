@@ -1,6 +1,6 @@
 # gorev2_monique
 
-Model: BEKLE-once-kimlik-denemesi
+Model: gemini-3.8-flash-lite-tts
 
 ## Kişiler
 - Monique: Monique Duval; kırklarının başında boşanma avukatı kadın. Sesi olgun, sıcak, orta-kalın, kendinden emin; zeki, hazırcevap, dik durur; korkunca bile dilini tutmaz, mizahı incedir. Kız çocuğu gibi değil, yetişkin bir kadın. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.

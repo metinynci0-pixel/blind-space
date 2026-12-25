@@ -1,6 +1,6 @@
 # banka_erkek
 
-Model: BEKLE-once-kimlik-denemesi
+Model: gemini-3.8-flash-tts
 
 ## Kişiler
 - Jordan: Jordan Cross; otuzlarında, işten yeni çıkarılmış motosikletli kurye, babasını kaybetmiş. Sesi kalın, alçak perdeli, göğüsten gelen, rahat; az konuşur, kuru bir mizahı var, duygusunu şakayla saklar. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
