@@ -68,6 +68,10 @@ GENEL_NOT = ("Dil Türkçe; doğal, günlük konuşma: okuma değil, sahnedeki b
              "Anlam vurgusunu doğal yere koy, cümle sonunu yutma. Spiker ya da reklam tonu yok.")
 
 
+GENEL_NOT_EN = ("The language is ENGLISH: a native General American speaker, no foreign accent. Say it like an actor living it, not reading. "
+                "Do not swallow sentence endings; put the stress where the meaning is.")
+
+
 def yonerge(metin, ton, kart, an):
     """Gemini TTS için yönetmen notu (Google'ın önerdiği bölüm düzeni); yalnız METİN okunur."""
     b = ["Aşağıdaki METİN'i seslendir. Yalnız METİN'deki cümleyi söyle; başlıkları ve notları ASLA okuma, ekleme yapma.", ""]
@@ -332,7 +336,8 @@ def main():
     if not ANAHTAR:
         sys.exit("GEMINI ANAHTARI YOK (depo ayarları > Secrets > GEMINI_API_KEY)")
     paket = pathlib.Path(sys.argv[1])
-    global DOGAL
+    global DOGAL, GENEL_NOT
+    if paket.exists() and re.search(r"^Dil:\s*İngilizce", paket.read_text(encoding="utf-8"), re.M): GENEL_NOT = GENEL_NOT_EN # paketteki 'Dil: İngilizce' satırı (26 Ara)
     DOGAL = bool(re.search(r"^Akış:\s*doğal", paket.read_text(encoding="utf-8"), re.M)) if paket.exists() else False
     if paket.stem == "anahtar_sina":  # her anahtarı model listesiyle dener (TTS kotası harcamaz)
         global _ak
