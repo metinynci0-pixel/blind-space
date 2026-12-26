@@ -2,46 +2,46 @@
 
 | Dosya | Konuşan | Ses | Model | Süre | Perde | Harf/sn | Durum |
 |---|---|---|---|---:|---:|---:|---|
-| polis_aranan/polis_aranan_nadine_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 6.28 | 190 | 11.8 | GEÇTİ |
-| polis_aranan/polis_aranan_nadine_02.ogg | Nadine | Gacrux | gemini-3.8-flash-tts | 3.02 | 132 | 11.9 | SORUN: perde |
-| polis_aranan/polis_aranan_nadine_03.ogg | Nadine | Gacrux | gemini-3.8-flash-tts | 1.99 | 144 | 13.0 | SORUN: perde |
-| polis_aranan/polis_aranan_nadine_04.ogg | Dükkâncı kadın | Sulafat | gemini-3.8-flash-tts | 3.05 | 193 | 13.1 | GEÇTİ |
-| polis_aranan/polis_aranan_tessa_01.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 5.09 | 320 | 12.6 | GEÇTİ |
-| polis_aranan/polis_aranan_tessa_02.ogg | Tessa | Leda | gemini-3.8-flash-tts | 2.23 | 291 | 12.5 | GEÇTİ |
-| polis_aranan/polis_aranan_tessa_03.ogg | Tessa | Leda | gemini-3.8-flash-tts | 3.02 | 216 | 10.9 | GEÇTİ |
-| polis_aranan/polis_aranan_tessa_04.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 3.15 | 176 | 15.3 | GEÇTİ |
-| polis_aranan/polis_aranan_noreen_01.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.38 | 222 | 18.1 | GEÇTİ |
-| polis_aranan/polis_aranan_noreen_02.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 6.76 | 189 | 12.1 | SORUN: sessizlik |
-| polis_aranan/polis_aranan_noreen_03.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 5.64 | 205 | 10.1 | SORUN: sessizlik |
-| polis_aranan/polis_aranan_noreen_04.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 2.87 | 250 | 13.2 | GEÇTİ |
-| polis_aranan/polis_aranan_noreen_05.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 3.81 | 208 | 9.2 | SORUN: sessizlik |
-| polis_aranan/polis_aranan_noreen_06.ogg | Noreen | Vindemiatrix | gemini-3.8-flash-tts | 3.38 | 178 | 11.3 | GEÇTİ |
-| polis_aranan/polis_aranan_noreen_07.ogg | Dükkâncı kadın | Sulafat | gemini-3.8-flash-tts | 3.71 | 190 | 14.6 | SORUN: sessizlik |
-| polis_aranan/polis_aranan_irma_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 5.17 | 195 | 14.1 | GEÇTİ |
-| polis_aranan/polis_aranan_irma_02.ogg | Irma | Despina | gemini-3.8-flash-tts | 3.24 | 200 | 11.7 | GEÇTİ |
-| polis_aranan/polis_aranan_irma_03.ogg | Irma | Despina | gemini-3.8-flash-tts | 3.05 | 239 | 13.1 | GEÇTİ |
-| polis_aranan/polis_aranan_irma_04.ogg | Dertli adam | Alnilam | gemini-3.8-flash-tts | 3.29 | 137 | 15.5 | GEÇTİ |
-| polis_aranan/polis_aranan_sheila_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 5.62 | 163 | 13.7 | SORUN: perde |
-| polis_aranan/polis_aranan_sheila_02.ogg | Rahat adam | Umbriel | gemini-3.8-flash-tts | 3.43 | 146 | 14.9 | SORUN: sessizlik |
-| polis_aranan/polis_aranan_sheila_03.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 2.42 | 205 | 10.3 | GEÇTİ |
-| polis_aranan/polis_aranan_sheila_04.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.34 | 267 | 15.4 | GEÇTİ |
-| polis_aranan/polis_aranan_sheila_05.ogg | Sheila | Erinome | gemini-3.8-flash-tts | 3.56 | 188 | 10.1 | GEÇTİ |
-| polis_aranan/polis_aranan_sheila_06.ogg | Sheila | Erinome | gemini-3.8-flash-tts | 3.10 | 195 | 11.6 | GEÇTİ |
-| polis_aranan/polis_aranan_sheila_07.ogg | Dertli adam | Alnilam | gemini-3.8-flash-tts | 3.09 | 151 | 13.6 | SORUN: perde |
-| polis_aranan/polis_aranan_ramona_01.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 2.62 | 208 | 14.9 | GEÇTİ |
-| polis_aranan/polis_aranan_ramona_02.ogg | Tedirgin kadın | Achernar | gemini-3.8-flash-tts | 3.92 | 216 | 14.0 | GEÇTİ |
-| polis_aranan/polis_aranan_ramona_03.ogg | Ramona | Sulafat | gemini-3.8-flash-tts | 3.86 | 195 | 11.4 | GEÇTİ |
-| polis_aranan/polis_aranan_ramona_04.ogg | Ramona | Sulafat | gemini-3.8-flash-tts | 2.31 | 216 | 12.6 | GEÇTİ |
-| polis_aranan/polis_aranan_ramona_05.ogg | Neşeli adam | Sadaltager | gemini-3.8-flash-tts | 3.01 | 148 | 13.6 | GEÇTİ |
-| polis_aranan/polis_aranan_faye_01.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 4.58 | 271 | 12.7 | GEÇTİ |
-| polis_aranan/polis_aranan_faye_02.ogg | Faye | Zephyr | gemini-3.8-flash-tts | 1.35 | 281 | 13.4 | GEÇTİ |
-| polis_aranan/polis_aranan_faye_03.ogg | Faye | Zephyr | gemini-3.8-flash-tts | 1.64 | 179 | 12.8 | GEÇTİ |
-| polis_aranan/polis_aranan_faye_04.ogg | Şaşkın kadın | Aoede | gemini-3.8-flash-tts | 2.96 | 271 | 12.8 | GEÇTİ |
-| polis_aranan/polis_aranan_stella_01.ogg | Meraklı kadın | Callirrhoe | gemini-3.8-flash-tts | 6.42 | 170 | 13.2 | GEÇTİ |
-| polis_aranan/polis_aranan_stella_02.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 3.49 | 203 | 10.6 | GEÇTİ |
-| polis_aranan/polis_aranan_stella_03.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 2.07 | 254 | 11.6 | GEÇTİ |
-| polis_aranan/polis_aranan_stella_04.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 1.99 | 242 | 17.1 | GEÇTİ |
-| polis_aranan/polis_aranan_stella_05.ogg | Stella | Autonoe | gemini-3.8-flash-tts | 3.01 | 213 | 12.3 | GEÇTİ |
+| polis_aranan/polis_aranan_nadine_01.ogg | Meraklı kadın | Callirrhoe | önceden | 6.28 | 190 | 11.8 | GEÇTİ |
+| polis_aranan/polis_aranan_nadine_02.ogg | Nadine | Autonoe | gemini-3.8-flash-tts | 2.59 | 156 | 13.9 | SORUN: perde |
+| polis_aranan/polis_aranan_nadine_03.ogg | Nadine | Autonoe | gemini-3.8-flash-tts | 2.35 | 182 | 11.1 | GEÇTİ |
+| polis_aranan/polis_aranan_nadine_04.ogg | Dükkâncı kadın | Sulafat | önceden | 3.05 | 193 | 13.1 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_01.ogg | Şaşkın kadın | Aoede | önceden | 5.09 | 320 | 12.6 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_02.ogg | Tessa | Leda | önceden | 2.23 | 291 | 12.5 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_03.ogg | Tessa | Leda | önceden | 3.02 | 216 | 10.9 | GEÇTİ |
+| polis_aranan/polis_aranan_tessa_04.ogg | Şaşkın kadın | Aoede | önceden | 3.15 | 176 | 15.3 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_01.ogg | Tedirgin kadın | Achernar | önceden | 2.38 | 222 | 18.1 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_02.ogg | Tedirgin kadın | Achernar | önceden | 6.76 | 189 | 12.1 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_03.ogg | Noreen | Vindemiatrix | önceden | 5.64 | 205 | 10.1 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_04.ogg | Noreen | Vindemiatrix | önceden | 2.87 | 250 | 13.2 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_05.ogg | Noreen | Vindemiatrix | önceden | 3.81 | 208 | 9.2 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_noreen_06.ogg | Noreen | Vindemiatrix | önceden | 3.38 | 178 | 11.3 | GEÇTİ |
+| polis_aranan/polis_aranan_noreen_07.ogg | Dükkâncı kadın | Sulafat | önceden | 3.71 | 190 | 14.6 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_irma_01.ogg | Meraklı kadın | Callirrhoe | önceden | 5.17 | 195 | 14.1 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_02.ogg | Irma | Despina | önceden | 3.24 | 200 | 11.7 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_03.ogg | Irma | Despina | önceden | 3.05 | 239 | 13.1 | GEÇTİ |
+| polis_aranan/polis_aranan_irma_04.ogg | Dertli adam | Alnilam | önceden | 3.29 | 137 | 15.5 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_01.ogg | Meraklı kadın | Callirrhoe | önceden | 5.62 | 163 | 13.7 | SORUN: perde |
+| polis_aranan/polis_aranan_sheila_02.ogg | Rahat adam | Umbriel | önceden | 3.43 | 146 | 14.9 | SORUN: sessizlik |
+| polis_aranan/polis_aranan_sheila_03.ogg | Meraklı kadın | Callirrhoe | önceden | 2.42 | 205 | 10.3 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_04.ogg | Tedirgin kadın | Achernar | önceden | 2.34 | 267 | 15.4 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_05.ogg | Sheila | Erinome | önceden | 3.56 | 188 | 10.1 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_06.ogg | Sheila | Erinome | önceden | 3.10 | 195 | 11.6 | GEÇTİ |
+| polis_aranan/polis_aranan_sheila_07.ogg | Dertli adam | Alnilam | - | - | - | - | ÜRETİLEMEDİ |
+| polis_aranan/polis_aranan_ramona_01.ogg | Tedirgin kadın | Achernar | önceden | 2.62 | 208 | 14.9 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_02.ogg | Tedirgin kadın | Achernar | önceden | 3.92 | 216 | 14.0 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_03.ogg | Ramona | Sulafat | önceden | 3.86 | 195 | 11.4 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_04.ogg | Ramona | Sulafat | önceden | 2.31 | 216 | 12.6 | GEÇTİ |
+| polis_aranan/polis_aranan_ramona_05.ogg | Neşeli adam | Sadaltager | önceden | 3.01 | 148 | 13.6 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_01.ogg | Şaşkın kadın | Aoede | önceden | 4.58 | 271 | 12.7 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_02.ogg | Faye | Zephyr | önceden | 1.35 | 281 | 13.4 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_03.ogg | Faye | Zephyr | önceden | 1.64 | 179 | 12.8 | GEÇTİ |
+| polis_aranan/polis_aranan_faye_04.ogg | Şaşkın kadın | Aoede | önceden | 2.96 | 271 | 12.8 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_01.ogg | Meraklı kadın | Callirrhoe | önceden | 6.42 | 170 | 13.2 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_02.ogg | Stella | Autonoe | önceden | 3.49 | 203 | 10.6 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_03.ogg | Stella | Autonoe | önceden | 2.07 | 254 | 11.6 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_04.ogg | Stella | Autonoe | önceden | 1.99 | 242 | 17.1 | GEÇTİ |
+| polis_aranan/polis_aranan_stella_05.ogg | Stella | Autonoe | önceden | 3.01 | 213 | 12.3 | GEÇTİ |
 | polis_aranan/polis_aranan_stella_06.ogg | Huysuz adam | Rasalgethi | - | - | - | - | ÜRETİLEMEDİ |
 | polis_aranan/polis_aranan_joyce_01.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
 | polis_aranan/polis_aranan_joyce_02.ogg | Tedirgin kadın | Achernar | - | - | - | - | ÜRETİLEMEDİ |
@@ -126,5 +126,5 @@
 | polis_aranan/polis_aranan_genel_04.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
 | polis_aranan/polis_aranan_genel_05.ogg | Telsiz | Iapetus | - | - | - | - | ÜRETİLEMEDİ |
 
-Sorunlu: 92
-Başarılı TTS çağrısı: 40; kota bitti: True
+Sorunlu: 91
+Başarılı TTS çağrısı: 2; kota bitti: True
