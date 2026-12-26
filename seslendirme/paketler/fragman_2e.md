@@ -1,0 +1,17 @@
+# Fragman 2e (tanıtım filminin anlatıcısı; aynı onaylı sözler, canlı noktalama)
+
+Model: gemini-3.8-flash-tts
+Akış: doğal
+
+## Kişiler
+- Betim: Anlatıcı; tarafsız, yumuşak, alçak sesli, orta perdeli erkek sesi.
+
+| Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
+|---|---|---|---|---|---|
+| tam1.ogg | Betim | Achird | canlı | Bu şehri yapan adam... onu hiç görmedi. Ama her sokağını biliyor! [long pause] Altı semt. Tek bir motosiklet. Ve Jordan! Bankada sekiz bin doları var! Yani... borcu. [long pause] Para lazım! Bir gün otobüs şoförü. Bir gün çöpçü. Bir gün polis! Ertesi gün... polis onun peşinde! Durmaz! [long pause] Acıkır... markete girer. Bunalır... gece kulübüne gider! Üç kadehten sonra direksiyona geçmez. O kadar da değil! [long pause] Dans eder! Balık tutar. Bir köpeğe... yuva olur. Bununla... arkadaş olmaz! [long pause] Ama bu şehirde herkes dost değil. Bazen, yumruk yeter. Bazen... yetmez! [long pause] Yarışır! Kazanırsa, zengin! Kaybederse... otobüse geri döner. [long pause] Bırakmadı. Gören de oynar! Görmeyen de! Ve bu daha başlangıç! Yeni görevler! Yeni yerler! Yeni insanlar! Blind Streets! Çok yakında... çok daha fazlası! | Tanıtım filmi |
+| tam2.ogg | Betim | Achird | canlı | Bu şehri yapan adam... onu hiç görmedi. Ama her sokağını biliyor! [long pause] Altı semt. Tek bir motosiklet. Ve Jordan! Bankada sekiz bin doları var! Yani... borcu. [long pause] Para lazım! Bir gün otobüs şoförü. Bir gün çöpçü. Bir gün polis! Ertesi gün... polis onun peşinde! Durmaz! [long pause] Acıkır... markete girer. Bunalır... gece kulübüne gider! Üç kadehten sonra direksiyona geçmez. O kadar da değil! [long pause] Dans eder! Balık tutar. Bir köpeğe... yuva olur. Bununla... arkadaş olmaz! [long pause] Ama bu şehirde herkes dost değil. Bazen, yumruk yeter. Bazen... yetmez! [long pause] Yarışır! Kazanırsa, zengin! Kaybederse... otobüse geri döner. [long pause] Bırakmadı. Gören de oynar! Görmeyen de! Ve bu daha başlangıç! Yeni görevler! Yeni yerler! Yeni insanlar! Blind Streets! Çok yakında... çok daha fazlası! | Tanıtım filmi |
+| tam3.ogg | Betim | Achird | canlı | Bu şehri yapan adam... onu hiç görmedi. Ama her sokağını biliyor! [long pause] Altı semt. Tek bir motosiklet. Ve Jordan! Bankada sekiz bin doları var! Yani... borcu. [long pause] Para lazım! Bir gün otobüs şoförü. Bir gün çöpçü. Bir gün polis! Ertesi gün... polis onun peşinde! Durmaz! [long pause] Acıkır... markete girer. Bunalır... gece kulübüne gider! Üç kadehten sonra direksiyona geçmez. O kadar da değil! [long pause] Dans eder! Balık tutar. Bir köpeğe... yuva olur. Bununla... arkadaş olmaz! [long pause] Ama bu şehirde herkes dost değil. Bazen, yumruk yeter. Bazen... yetmez! [long pause] Yarışır! Kazanırsa, zengin! Kaybederse... otobüse geri döner. [long pause] Bırakmadı. Gören de oynar! Görmeyen de! Ve bu daha başlangıç! Yeni görevler! Yeni yerler! Yeni insanlar! Blind Streets! Çok yakında... çok daha fazlası! | Tanıtım filmi |
+| f2.ogg | Betim | Achird | canlı | Altı semt. Tek bir motosiklet. Ve Jordan! Bankada sekiz bin doları var! Yani... borcu. | Tanıtım filmi |
+| f4.ogg | Betim | Achird | canlı | Acıkır... markete girer. Bunalır... gece kulübüne gider! Üç kadehten sonra direksiyona geçmez. O kadar da değil! | Tanıtım filmi |
+| f5.ogg | Betim | Achird | canlı | Dans eder! Balık tutar. Bir köpeğe... yuva olur. Bununla... arkadaş olmaz! | Tanıtım filmi |
+| f7.ogg | Betim | Achird | canlı | Yarışır! Kazanırsa, zengin! Kaybederse... otobüse geri döner. | Tanıtım filmi |
