@@ -1,0 +1,20 @@
+# gorev2_son_kadin2
+
+Model: gemini-3.8-flash-lite-tts
+
+## Kişiler
+- Monique: Monique Duval; kırklarının başında boşanma avukatı kadın. Sesi olgun, sıcak, orta-kalın, kendinden emin; zeki, hazırcevap, dik durur; korkunca bile dilini tutmaz, mizahı incedir. Kız çocuğu gibi değil, yetişkin bir kadın. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
+- Adam: Kovalayan arabadaki kırklarında kaba adam. Sesi kalın, hırıltılı, tehditkâr. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
+
+| Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
+|---|---|---|---|---|---|
+| gorev2_s3_kurtulduk_c.ogg | Monique | Vindemiatrix | nefesini bırakır, kendi olgun ve sıcak sesiyle, sakin | Kurtulduk. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Polis onların peşine düştü. |
+| gorev2_s3_kurtulduk_d.ogg | Monique | Vindemiatrix | inanamadan, alçak ve kısık, kendi olgun sesiyle | Kurtulduk. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Polis onların peşine düştü. |
+| banka_b_h5_c.ogg | Monique | Vindemiatrix | dürüst, düz, kendi olgun sesiyle | Bilmiyorum. | Meydanda yüz yüze; Jordan bankadan gelen icra kâğıdını avukat Monique'e getirdi, borç yüzünden babasının evini kaybetmek üzere. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Kim? |
+| banka_b_h5_d.ogg | Monique | Vindemiatrix | biraz düşünür, sonra açıkça söyler | Bilmiyorum. | Meydanda yüz yüze; Jordan bankadan gelen icra kâğıdını avukat Monique'e getirdi, borç yüzünden babasının evini kaybetmek üzere. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Kim? |
+| gorev2_s3_sus_c.ogg | Monique | Vindemiatrix | kuru bir alayla, kendi olgun sesiyle, bağırmadan | Sus da sür. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Saçın bozuldu. |
+| gorev2_s3_sus_d.ogg | Monique | Vindemiatrix | sabrı taşmış ama gülümser | Sus da sür. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Saçın bozuldu. |
+| gorev2_s3_dur_c.ogg | Monique | Vindemiatrix | şaşkın, uyarır; sesi incelmez, olgun kalır | Jordan, dur! | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bitti. Duruşma başladı. |
+| gorev2_s3_dur_d.ogg | Monique | Vindemiatrix | kısa ve kararlı seslenir, tiz değil | Jordan, dur! | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bitti. Duruşma başladı. |
+| gorev2_s3_adam_c.ogg | Adam | Schedar | kalın sesiyle emir verir, sözcükler açık | Durdur o motoru! | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bir dakikamız kaldı Jordan! |
+| gorev2_s3_adam_d.ogg | Adam | Schedar | tehditkâr, ağır, kalın | Durdur o motoru! | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bir dakikamız kaldı Jordan! |
