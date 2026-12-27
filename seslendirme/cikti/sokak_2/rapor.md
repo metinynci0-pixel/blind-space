@@ -92,58 +92,58 @@
 | yaya/s27/s27_tel_tepki_sert_2.ogg | Celeste | Achernar | önceden | 3.09 | 213 | 15.2 | GEÇTİ |
 | yaya/s27/s27_tel_kapanis_1.ogg | Celeste | Achernar | önceden | 3.06 | 252 | 15.7 | GEÇTİ |
 | yaya/s27/s27_tel_susma_1.ogg | Celeste | Achernar | önceden | 2.56 | 239 | 18.8 | GEÇTİ |
-| yaya/s27/s27_gel_acilis_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 3.70 | 200 | 16.5 | GEÇTİ |
-| yaya/s27/s27_gel_acilis_2.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 4.59 | 208 | 16.5 | GEÇTİ |
-| yaya/s27/s27_gel_tepki_alayci_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 3.99 | 174 | 15.0 | GEÇTİ |
-| yaya/s27/s27_gel_tepki_esprili_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 4.61 | 195 | 14.8 | GEÇTİ |
-| yaya/s27/s27_gel_tepki_sert_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 4.05 | 190 | 14.6 | GEÇTİ |
-| yaya/s27/s27_gel_kapanis_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 3.38 | 216 | 18.7 | GEÇTİ |
-| yaya/s27/s27_gel_susma_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 3.42 | 246 | 16.7 | GEÇTİ |
-| yaya/s27/s27_ayrilis_1.ogg | Celeste | Achernar | gemini-3.8-flash-lite-tts | 3.46 | 184 | 18.5 | GEÇTİ |
-| yaya/s28/s28_b1_acilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.63 | 148 | 16.8 | GEÇTİ |
-| yaya/s28/s28_b1_acilis_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.35 | 126 | 18.8 | GEÇTİ |
-| yaya/s28/s28_b1_tepki_alayci_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.12 | 105 | 15.7 | GEÇTİ |
-| yaya/s28/s28_b1_tepki_esprili_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.92 | 122 | 15.1 | GEÇTİ |
-| yaya/s28/s28_b1_tepki_sert_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.69 | 106 | 16.4 | GEÇTİ |
-| yaya/s28/s28_b1_kapanis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.95 | 116 | 22.4 | SORUN: hızlı |
-| yaya/s28/s28_b2_tanima_iyi_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.22 | 163 | 16.2 | SORUN: perde |
-| yaya/s28/s28_b2_tanima_notr_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.99 | 162 | 19.1 | SORUN: perde |
-| yaya/s28/s28_b2_tanima_kotu_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.80 | 129 | 20.0 | GEÇTİ |
-| yaya/s28/s28_b2_acilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 4.25 | 162 | 18.3 | SORUN: perde |
-| yaya/s28/s28_b2_acilis_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 5.77 | 123 | 17.5 | GEÇTİ |
-| yaya/s28/s28_b2_tepki_alayci_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.29 | 136 | 21.8 | SORUN: hızlı |
-| yaya/s28/s28_b2_tepki_esprili_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.31 | 125 | 15.4 | GEÇTİ |
-| yaya/s28/s28_b2_tepki_sert_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.07 | 101 | 18.4 | GEÇTİ |
+| yaya/s27/s27_gel_acilis_1.ogg | Celeste | Achernar | önceden | 3.70 | 200 | 16.5 | GEÇTİ |
+| yaya/s27/s27_gel_acilis_2.ogg | Celeste | Achernar | önceden | 4.59 | 208 | 16.5 | GEÇTİ |
+| yaya/s27/s27_gel_tepki_alayci_1.ogg | Celeste | Achernar | önceden | 3.99 | 174 | 15.0 | GEÇTİ |
+| yaya/s27/s27_gel_tepki_esprili_1.ogg | Celeste | Achernar | önceden | 4.61 | 195 | 14.8 | GEÇTİ |
+| yaya/s27/s27_gel_tepki_sert_1.ogg | Celeste | Achernar | önceden | 4.05 | 190 | 14.6 | GEÇTİ |
+| yaya/s27/s27_gel_kapanis_1.ogg | Celeste | Achernar | önceden | 3.38 | 216 | 18.7 | GEÇTİ |
+| yaya/s27/s27_gel_susma_1.ogg | Celeste | Achernar | önceden | 3.42 | 246 | 16.7 | GEÇTİ |
+| yaya/s27/s27_ayrilis_1.ogg | Celeste | Achernar | önceden | 3.46 | 184 | 18.5 | GEÇTİ |
+| yaya/s28/s28_b1_acilis_1.ogg | Augie | Puck | önceden | 3.63 | 148 | 16.8 | GEÇTİ |
+| yaya/s28/s28_b1_acilis_2.ogg | Augie | Puck | önceden | 3.35 | 126 | 18.8 | GEÇTİ |
+| yaya/s28/s28_b1_tepki_alayci_1.ogg | Augie | Puck | önceden | 3.12 | 105 | 15.7 | GEÇTİ |
+| yaya/s28/s28_b1_tepki_esprili_1.ogg | Augie | Puck | önceden | 2.92 | 122 | 15.1 | GEÇTİ |
+| yaya/s28/s28_b1_tepki_sert_1.ogg | Augie | Puck | önceden | 2.69 | 106 | 16.4 | GEÇTİ |
+| yaya/s28/s28_b1_kapanis_1.ogg | Augie | Puck | önceden | 2.95 | 116 | 22.4 | SORUN: hızlı |
+| yaya/s28/s28_b2_tanima_iyi_1.ogg | Augie | Puck | önceden | 2.22 | 163 | 16.2 | SORUN: perde |
+| yaya/s28/s28_b2_tanima_notr_1.ogg | Augie | Puck | önceden | 1.99 | 162 | 19.1 | SORUN: perde |
+| yaya/s28/s28_b2_tanima_kotu_1.ogg | Augie | Puck | önceden | 2.80 | 129 | 20.0 | GEÇTİ |
+| yaya/s28/s28_b2_acilis_1.ogg | Augie | Puck | önceden | 4.25 | 162 | 18.3 | SORUN: perde |
+| yaya/s28/s28_b2_acilis_2.ogg | Augie | Puck | önceden | 5.77 | 123 | 17.5 | GEÇTİ |
+| yaya/s28/s28_b2_tepki_alayci_1.ogg | Augie | Puck | önceden | 2.29 | 136 | 21.8 | SORUN: hızlı |
+| yaya/s28/s28_b2_tepki_esprili_1.ogg | Augie | Puck | önceden | 3.31 | 125 | 15.4 | GEÇTİ |
+| yaya/s28/s28_b2_tepki_sert_1.ogg | Augie | Puck | önceden | 2.07 | 101 | 18.4 | GEÇTİ |
 | yaya/s28/s28_b2_kapanis_1.ogg | Augie | Puck | önceden | 3.09 | 117 | 16.5 | GEÇTİ |
-| yaya/s28/s28_bv_acilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.50 | 130 | 16.6 | GEÇTİ |
-| yaya/s28/s28_bv_acilis_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.71 | 152 | 16.7 | SORUN: perde |
-| yaya/s28/s28_bv_acilis_3.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.38 | 142 | 17.5 | GEÇTİ |
-| yaya/s28/s28_bv_tepki_alayci_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.50 | 155 | 17.6 | SORUN: perde |
-| yaya/s28/s28_bv_tepki_alayci_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.49 | 157 | 18.9 | SORUN: perde |
-| yaya/s28/s28_bv_tepki_esprili_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.05 | 148 | 19.5 | GEÇTİ |
-| yaya/s28/s28_bv_tepki_esprili_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.40 | 178 | 18.8 | SORUN: perde |
-| yaya/s28/s28_bv_tepki_sert_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.63 | 139 | 19.0 | GEÇTİ |
-| yaya/s28/s28_bv_tepki_sert_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.99 | 188 | 19.4 | SORUN: perde |
-| yaya/s28/s28_bv_kapanis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.52 | 145 | 16.5 | GEÇTİ |
-| yaya/s28/s28_bv_susma_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.19 | 109 | 19.2 | GEÇTİ |
-| yaya/s28/s28_tel_acilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.75 | 184 | 15.3 | SORUN: perde |
-| yaya/s28/s28_tel_acilis_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.83 | 137 | 18.0 | GEÇTİ |
-| yaya/s28/s28_tel_tepki_alayci_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.95 | 128 | 20.5 | SORUN: hızlı |
+| yaya/s28/s28_bv_acilis_1.ogg | Augie | Puck | önceden | 3.50 | 130 | 16.6 | GEÇTİ |
+| yaya/s28/s28_bv_acilis_2.ogg | Augie | Puck | önceden | 3.71 | 152 | 16.7 | SORUN: perde |
+| yaya/s28/s28_bv_acilis_3.ogg | Augie | Puck | önceden | 3.38 | 142 | 17.5 | GEÇTİ |
+| yaya/s28/s28_bv_tepki_alayci_1.ogg | Augie | Puck | önceden | 2.50 | 155 | 17.6 | SORUN: perde |
+| yaya/s28/s28_bv_tepki_alayci_2.ogg | Augie | Puck | önceden | 2.49 | 157 | 18.9 | SORUN: perde |
+| yaya/s28/s28_bv_tepki_esprili_1.ogg | Augie | Puck | önceden | 2.05 | 148 | 19.5 | GEÇTİ |
+| yaya/s28/s28_bv_tepki_esprili_2.ogg | Augie | Puck | önceden | 2.40 | 178 | 18.8 | SORUN: perde |
+| yaya/s28/s28_bv_tepki_sert_1.ogg | Augie | Puck | önceden | 2.63 | 139 | 19.0 | GEÇTİ |
+| yaya/s28/s28_bv_tepki_sert_2.ogg | Augie | Puck | önceden | 2.99 | 188 | 19.4 | SORUN: perde |
+| yaya/s28/s28_bv_kapanis_1.ogg | Augie | Puck | önceden | 3.52 | 145 | 16.5 | GEÇTİ |
+| yaya/s28/s28_bv_susma_1.ogg | Augie | Puck | önceden | 2.19 | 109 | 19.2 | GEÇTİ |
+| yaya/s28/s28_tel_acilis_1.ogg | Augie | Puck | önceden | 2.75 | 184 | 15.3 | SORUN: perde |
+| yaya/s28/s28_tel_acilis_2.ogg | Augie | Puck | önceden | 1.83 | 137 | 18.0 | GEÇTİ |
+| yaya/s28/s28_tel_tepki_alayci_1.ogg | Augie | Puck | önceden | 1.95 | 128 | 20.5 | SORUN: hızlı |
 | yaya/s28/s28_tel_tepki_alayci_2.ogg | Augie | Puck | önceden | 2.39 | 134 | 19.6 | GEÇTİ |
-| yaya/s28/s28_tel_tepki_esprili_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.11 | 165 | 18.0 | SORUN: perde |
-| yaya/s28/s28_tel_tepki_esprili_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.86 | 168 | 18.9 | SORUN: perde |
-| yaya/s28/s28_tel_tepki_sert_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.23 | 160 | 18.8 | SORUN: perde |
-| yaya/s28/s28_tel_tepki_sert_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.82 | 158 | 20.3 | SORUN: hızlı, perde |
-| yaya/s28/s28_tel_kapanis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.42 | 114 | 17.8 | GEÇTİ |
-| yaya/s28/s28_tel_susma_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.44 | 115 | 18.9 | GEÇTİ |
-| yaya/s28/s28_gel_acilis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_acilis_2.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_tepki_alayci_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_tepki_esprili_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_tepki_sert_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_kapanis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_gel_susma_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s28/s28_ayrilis_1.ogg | Augie | Puck | - | - | - | - | ÜRETİLEMEDİ |
+| yaya/s28/s28_tel_tepki_esprili_1.ogg | Augie | Puck | önceden | 2.11 | 165 | 18.0 | SORUN: perde |
+| yaya/s28/s28_tel_tepki_esprili_2.ogg | Augie | Puck | önceden | 1.86 | 168 | 18.9 | SORUN: perde |
+| yaya/s28/s28_tel_tepki_sert_1.ogg | Augie | Puck | önceden | 2.23 | 160 | 18.8 | SORUN: perde |
+| yaya/s28/s28_tel_tepki_sert_2.ogg | Augie | Puck | önceden | 1.82 | 158 | 20.3 | SORUN: hızlı, perde |
+| yaya/s28/s28_tel_kapanis_1.ogg | Augie | Puck | önceden | 2.42 | 114 | 17.8 | GEÇTİ |
+| yaya/s28/s28_tel_susma_1.ogg | Augie | Puck | önceden | 2.44 | 115 | 18.9 | GEÇTİ |
+| yaya/s28/s28_gel_acilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.93 | 155 | 15.5 | SORUN: perde |
+| yaya/s28/s28_gel_acilis_2.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.60 | 148 | 21.6 | SORUN: hızlı |
+| yaya/s28/s28_gel_tepki_alayci_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.75 | 104 | 12.8 | GEÇTİ |
+| yaya/s28/s28_gel_tepki_esprili_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 3.34 | 137 | 15.9 | GEÇTİ |
+| yaya/s28/s28_gel_tepki_sert_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.26 | 145 | 20.8 | SORUN: hızlı |
+| yaya/s28/s28_gel_kapanis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 1.98 | 127 | 20.7 | SORUN: hızlı |
+| yaya/s28/s28_gel_susma_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.54 | 108 | 18.5 | GEÇTİ |
+| yaya/s28/s28_ayrilis_1.ogg | Augie | Puck | gemini-3.8-flash-lite-tts | 2.62 | 165 | 19.1 | SORUN: perde |
 
-Sorunlu: 25
-Başarılı TTS çağrısı: 42; kota bitti: True
+Sorunlu: 22
+Başarılı TTS çağrısı: 8; kota bitti: False
