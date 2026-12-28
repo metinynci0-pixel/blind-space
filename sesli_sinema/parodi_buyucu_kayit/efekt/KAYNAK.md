@@ -11,3 +11,8 @@
 - salon: Airport waiting room.wav ( BonnyOrbit 334135 )
 - tus: Cherry MX Brown Mechanical Keyboard Sound.mp3 ( NickTHH 432432 )
 - yazici: old dot-matrix printer ( viertelnachvier 181420 )
+- gumbur: Deep Cinematic Boom ( Alliare 825864 )
+- kepenk: Garage door closing ( Walking.With.Microphones 624397 )
+- ruzgar: 200509 Wind, window, cold gusts, moan, whistle, 1pm.wav ( TRP 567356 )
+- saskin: CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_FUMA-AmbeoVR.wav ( ShangusBurger 764102 )
+- titrek: turning on flickering lights ( Soundyoinkerbutlegally 733469 )
