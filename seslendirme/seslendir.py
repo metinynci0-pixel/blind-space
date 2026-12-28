@@ -90,6 +90,9 @@ def _govde(yazi, ses, sistem=None):
     g = {"contents": [{"role": "user", "parts": [{"text": yazi}]}],
          "generationConfig": {"responseModalities": ["AUDIO"],
                               "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
+    if "+" in ses:  # İKİ KİŞİ TEK KAYITTA (28 Ara): Ses sütunu 'Ad=Ses+Ad=Ses', metinde satır başları 'Ad: söz'
+        g["generationConfig"]["speechConfig"] = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": k, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for k, v in (c.split("=") for c in ses.split("+"))]}}
     if sistem:
         g["systemInstruction"] = {"parts": [{"text": sistem}]}
     return g
@@ -301,11 +304,11 @@ def denetle(dosya, ses, metin):
     sorun = []
     if hiz > 20:
         sorun.append("hızlı")
-    if sure > 1.5 and hiz < 7:
+    if sure > 1.5 and hiz < (3 if DOGAL and sure > 40 else 7):  # uzun sahnede oyuncunun susuşları sayılır (28 Ara)
         sorun.append("uzun (not okunmuş olabilir)")
     if ic > 0.5:
         sorun.append("sessizlik")
-    if hz and (hz < 170 if kadin else hz >= 150):
+    if hz and "+" not in ses and (hz < 170 if kadin else hz >= 150):
         sorun.append("perde")
     # CIZIRTI (22 Ara): bitmiş kayıtta sondaki ek kaldıysa raporda görünsün
     if son_gurultu(x, 16000) is not None:
@@ -329,7 +332,7 @@ def satirlar(paket):
     for s in paket.read_text(encoding="utf-8").splitlines():
         h = [c.strip() for c in s.strip().strip("|").split("|")]
         if len(h) >= 5 and h[0].endswith(".ogg"):
-            yield h[0], h[1], h[2], h[3], h[4], (h[5] if len(h) > 5 else "")
+            yield h[0], h[1], h[2], h[3], h[4].replace("<br>", "\n"), (h[5] if len(h) > 5 else "")
 
 
 def main():
