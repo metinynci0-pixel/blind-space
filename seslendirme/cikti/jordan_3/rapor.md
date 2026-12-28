@@ -27,21 +27,21 @@
 | yaya/s35/s35_b1_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 3.53 | 186 | 15.8 | SORUN: perde |
 | yaya/s35/s35_b1_secim_esprili_1.ogg | Jordan | Zubenelgenubi | önceden | 4.14 | 213 | 14.0 | SORUN: perde |
 | yaya/s35/s35_b2_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 3.20 | 148 | 15.3 | GEÇTİ |
-| yaya/s35/s35_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.20 | 147 | 19.5 | GEÇTİ |
-| yaya/s35/s35_b3_secim_alayci_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.15 | 163 | 20.0 | SORUN: hızlı, perde |
-| yaya/s35/s35_b3_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.35 | 152 | 19.6 | SORUN: perde |
-| yaya/s37/s37_b1_secim_alayci_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.48 | 178 | 16.1 | SORUN: perde |
-| yaya/s37/s37_b1_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.24 | 145 | 20.5 | SORUN: hızlı |
-| yaya/s37/s37_b1_secim_sert_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 3.04 | 157 | 15.5 | SORUN: perde |
-| yaya/s37/s37_b2_secim_alayci_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.99 | 160 | 15.7 | SORUN: perde |
-| yaya/s37/s37_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s37/s37_b2_secim_sert_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b1_secim_alayci_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b1_secim_esprili_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b1_secim_sert_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b2_secim_alayci_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
-| yaya/s40/s40_b2_secim_sert_1.ogg | Jordan | Zubenelgenubi | - | - | - | - | ÜRETİLEMEDİ |
+| yaya/s35/s35_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | önceden | 2.20 | 147 | 19.5 | GEÇTİ |
+| yaya/s35/s35_b3_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 2.15 | 163 | 20.0 | SORUN: hızlı, perde |
+| yaya/s35/s35_b3_secim_esprili_1.ogg | Jordan | Zubenelgenubi | önceden | 2.35 | 152 | 19.6 | SORUN: perde |
+| yaya/s37/s37_b1_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 2.48 | 178 | 16.1 | SORUN: perde |
+| yaya/s37/s37_b1_secim_esprili_1.ogg | Jordan | Zubenelgenubi | önceden | 2.24 | 145 | 20.5 | SORUN: hızlı |
+| yaya/s37/s37_b1_secim_sert_1.ogg | Jordan | Zubenelgenubi | önceden | 3.04 | 157 | 15.5 | SORUN: perde |
+| yaya/s37/s37_b2_secim_alayci_1.ogg | Jordan | Zubenelgenubi | önceden | 2.99 | 160 | 15.7 | SORUN: perde |
+| yaya/s37/s37_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 1.88 | 144 | 22.3 | SORUN: hızlı |
+| yaya/s37/s37_b2_secim_sert_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.70 | 149 | 18.1 | GEÇTİ |
+| yaya/s40/s40_b1_secim_alayci_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.08 | 216 | 19.7 | SORUN: perde |
+| yaya/s40/s40_b1_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 3.09 | 147 | 18.1 | GEÇTİ |
+| yaya/s40/s40_b1_secim_sert_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.42 | 158 | 15.7 | SORUN: perde |
+| yaya/s40/s40_b2_secim_alayci_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 2.42 | 165 | 18.2 | SORUN: perde |
+| yaya/s40/s40_b2_secim_esprili_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 3.00 | 148 | 17.3 | GEÇTİ |
+| yaya/s40/s40_b2_secim_sert_1.ogg | Jordan | Zubenelgenubi | gemini-3.8-flash-tts | 3.17 | 147 | 17.0 | GEÇTİ |
 
-Sorunlu: 26
-Başarılı TTS çağrısı: 7; kota bitti: True
+Sorunlu: 22
+Başarılı TTS çağrısı: 8; kota bitti: False
