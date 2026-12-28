@@ -1,0 +1,11 @@
+Hepsi Freesound, CC0 (kendi müziğimiz karistir.py içinde üretilir):
+- gece: AMB_Rural_Summer_Night (AnthonyRamirez 425425)
+- kapi: Kicking/Forcing/Breaking Wooden Door (qubodup 160213)
+- kapi2: door wood impact hit kick open (kyles 452596)
+- tesbih: beads (jsaylee 489471)
+- gumbur: Deep Cinematic Boom (Alliare 825864)
+- isirik: Bite Apple (wadaltmon 275015)
+- kedi_miyav: skymary 412017; _2: TRNGLE 362652; _3: Mafon2 436541
+- tahta_gicirti: Creaking Wooden Floor (SoundDesignForYou 646695)
+- adim1: grass steps (Nox_Sound 556042)
+- lunapark_tahta_vur_1: tahta vuruşu, Freesound CC0
