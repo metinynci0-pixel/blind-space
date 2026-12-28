@@ -1,0 +1,16 @@
+# gorev2_uzun_kadin
+
+Model: gemini-3.8-flash-lite-tts
+
+## Kişiler
+- Monique: Monique Duval; kırklarının başında boşanma avukatı kadın. Sesi olgun, sıcak, orta-kalın, kendinden emin; zeki, hazırcevap, dik durur; korkunca bile dilini tutmaz, mizahı incedir. Kız çocuğu gibi değil, yetişkin bir kadın. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
+- Adam: Kovalayan arabadaki kırklarında kaba adam. Sesi kalın, hırıltılı, tehditkâr. Türkçeyi doğal, gündelik İstanbul ağzıyla konuşur; yazıdan okumaz, yaşar.
+
+| Dosya | Konuşan | Ses | Ton, hareket | Cümle | An |
+|---|---|---|---|---|---|
+| gorev2_s3_sus_k.ogg | Monique | Vindemiatrix | kuru bir alayla, olgun sesiyle; cümleler arasında bir saniye durur | Şakanın sırası değil şimdi. ... Sus da sür. ... Arkamızdan hâlâ geliyorlar. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Saçın bozuldu. |
+| gorev2_s3_dur_k.ogg | Monique | Vindemiatrix | şaşkın, uyarır; sesi olgun kalır; cümleler arasında bir saniye durur | Bir dakika, orada bir şey var. ... Jordan, dur! ... Şurada, sağda dur işte. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bitti. Duruşma başladı. |
+| gorev2_s3_sus_l.ogg | Monique | Vindemiatrix | gülmesini saklar; cümleler arasında bir saniye durur | Şakanın sırası değil şimdi. ... Sus da sür. ... Arkamızdan hâlâ geliyorlar. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Saçın bozuldu. |
+| gorev2_s3_dur_l.ogg | Monique | Vindemiatrix | kararlı, tiz değil; cümleler arasında bir saniye durur | Bir dakika, orada bir şey var. ... Jordan, dur! ... Şurada, sağda dur işte. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bitti. Duruşma başladı. |
+| gorev2_s3_sus_m.ogg | Monique | Vindemiatrix | kısa ve net; cümleler arasında bir saniye durur | Şakanın sırası değil şimdi. ... Sus da sür. ... Arkamızdan hâlâ geliyorlar. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Jordan: Saçın bozuldu. |
+| gorev2_s3_dur_m.ogg | Monique | Vindemiatrix | telaşlı ama olgun; cümleler arasında bir saniye durur | Bir dakika, orada bir şey var. ... Jordan, dur! ... Şurada, sağda dur işte. | Eski bir motorun üstünde, trafikte; Monique arkada Jordan'a sarılmış, arkalarında onları kovalayan koyu bir araba var, rüzgâr ve motor sesinin üstünden konuşuyorlar. Bundan hemen önceki söz (bağlam içindir, OKUNMAZ): Monique: Bitti. Duruşma başladı. |
