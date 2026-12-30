@@ -1,1 +1,0 @@
-# Değişiklik notları
